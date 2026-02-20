@@ -1,0 +1,2 @@
+langdetect==1.0.9
+python-docx==0.8.11

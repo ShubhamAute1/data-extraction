@@ -1,0 +1,711 @@
+[
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Verfahren zur Reparatur einer Lackzusammensetzung und Verwendung von Schallwellen zur Reparatur einer Lackzusammensetzung",
+    "output": "Method for repairing a paint composition and use of sound waves for repairing a paint composition"
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Method for repairing a paint composition and use of sound waves for repairing a paint composition",
+    "output": "Verfahren zur Reparatur einer Lackzusammensetzung und Verwendung von Schallwellen zur Reparatur einer Lackzusammensetzung"
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "TECHNISCHES GEBIET\nDie vorliegende Offenbarung bezieht sich im Allgemeinen auf die Reparatur von zu Lackdefekten neigenden Lackzusammensetzungen, im Speziellen unter Verwendung von Schallwellen.",
+    "output": "TECHNICAL AREA\nThe present disclosure relates generally to the repair of paint compositions prone to paint defects, more particularly using sound waves."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "TECHNICAL AREA\nThe present disclosure relates generally to the repair of paint compositions prone to paint defects, more particularly using sound waves.",
+    "output": "TECHNISCHES GEBIET\nDie vorliegende Offenbarung bezieht sich im Allgemeinen auf die Reparatur von zu Lackdefekten neigenden Lackzusammensetzungen, im Speziellen unter Verwendung von Schallwellen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "TECHNISCHER HINTERGRUND\nLackzusammensetzungen können bei längerer Lagerung dazu neigen, Cluster von Lackpartikeln, d.h. von Lackpolymeren zu bilden. Zudem können sich über die Zeit Mizellen aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung bilden.",
+    "output": "TECHNICAL BACKGROUND\nPaint compositions can tend to form clusters of paint particles, i.e. paint polymers, during prolonged storage. In addition, micelles of components acting as surfactants can form in the paint composition over time."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "TECHNICAL BACKGROUND\nPaint compositions can tend to form clusters of paint particles, i.e. paint polymers, during prolonged storage. In addition, micelles of components acting as surfactants can form in the paint composition over time.",
+    "output": "TECHNISCHER HINTERGRUND\nLackzusammensetzungen können bei längerer Lagerung dazu neigen, Cluster von Lackpartikeln, d.h. von Lackpolymeren zu bilden. Zudem können sich über die Zeit Mizellen aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung bilden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Diese Cluster und Mizellen können allerdings beim Aushärten der Lackzusammensetzung zu bestimmten Ungleichmäßigkeiten und Defekten in dem fertigten Lack, wie beispielsweise zu Kraterdefekten, Dellen, und Fischaugen, allgemein zu Oberflächenstörungen, führen.",
+    "output": "However, these clusters and micelles can lead to certain non-uniformities and defects in the finished paint, such as crater defects, dents, and fish eyes, generally surface defects, when the paint composition cures."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "However, these clusters and micelles can lead to certain non-uniformities and defects in the finished paint, such as crater defects, dents, and fish eyes, generally surface defects, when the paint composition cures.",
+    "output": "Diese Cluster und Mizellen können allerdings beim Aushärten der Lackzusammensetzung zu bestimmten Ungleichmäßigkeiten und Defekten in dem fertigten Lack, wie beispielsweise zu Kraterdefekten, Dellen, und Fischaugen, allgemein zu Oberflächenstörungen, führen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Solche Lackdefekte sind optisch wenig ansprechend und werden zudem erst im Laufe der Verwendung der Lackzusammensetzung erkannt. Um eine aus Umweltschutzgründen wenig erstrebenswerte vollständige Entsorgung einer solchen defekten Lackzusammensetzung zu vermeiden, wurde im Stand der Technik bisher versucht, defekte Lackzusammensetzungen durch spezielle Filterverfahren zu reparieren oder zumindest die defekte Lackzusammensetzung mit einer nicht-defekten Lackzusammensetzung so zu verdünnen, dass die Defekte im fertigen Lack nicht mehr auftreten.",
+    "output": "Such paint defects are visually unappealing and, moreover, are only detected in the course of using the paint composition. In order to avoid complete disposal of such a defective coating composition, which is not very desirable from an environmental point of view, attempts have been made in the prior art to repair defective coating compositions by means of special filter processes or at least to dilute the defective coating composition with a non-defective coating composition in such a way that the defects no longer occur in the finished coating."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Such paint defects are visually unappealing and, moreover, are only detected in the course of using the paint composition. In order to avoid complete disposal of such a defective coating composition, which is not very desirable from an environmental point of view, attempts have been made in the prior art to repair defective coating compositions by means of special filter processes or at least to dilute the defective coating composition with a non-defective coating composition in such a way that the defects no longer occur in the finished coating.",
+    "output": "Solche Lackdefekte sind optisch wenig ansprechend und werden zudem erst im Laufe der Verwendung der Lackzusammensetzung erkannt. Um eine aus Umweltschutzgründen wenig erstrebenswerte vollständige Entsorgung einer solchen defekten Lackzusammensetzung zu vermeiden, wurde im Stand der Technik bisher versucht, defekte Lackzusammensetzungen durch spezielle Filterverfahren zu reparieren oder zumindest die defekte Lackzusammensetzung mit einer nicht-defekten Lackzusammensetzung so zu verdünnen, dass die Defekte im fertigen Lack nicht mehr auftreten."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Derartige Methoden sind allerdings lediglich bei kleineren Defekten, wie beispielsweise bei flachen Oberflächendefekten und Dellen erfolgreich. Zudem wurde gefunden, dass die Defekte in manchen Fällen nach einer bestimmten Zeit auch wieder auftreten können.",
+    "output": "However, such methods are only successful for minor defects, such as shallow surface defects and dents. In addition, it has been found that in some cases the defects can also reappear after a certain period of time."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "However, such methods are only successful for minor defects, such as shallow surface defects and dents. In addition, it has been found that in some cases the defects can also reappear after a certain period of time.",
+    "output": "Derartige Methoden sind allerdings lediglich bei kleineren Defekten, wie beispielsweise bei flachen Oberflächendefekten und Dellen erfolgreich. Zudem wurde gefunden, dass die Defekte in manchen Fällen nach einer bestimmten Zeit auch wieder auftreten können."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Insbesondere hat sich herausgestellt, dass eine einmal erfolgte Mizellenbildung aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung nur schwerlich, wenn überhaupt, rückgängig gemacht werden kann und solche Mizellen die Lackqualität nachhaltig beeinträchtigen.",
+    "output": "In particular, it has been found that once a micelle has formed from constituents acting as surfactants in the coating composition, it is difficult, if not impossible, to reverse it, and such micelles have a lasting adverse effect on coating quality."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In particular, it has been found that once a micelle has formed from constituents acting as surfactants in the coating composition, it is difficult, if not impossible, to reverse it, and such micelles have a lasting adverse effect on coating quality.",
+    "output": "Insbesondere hat sich herausgestellt, dass eine einmal erfolgte Mizellenbildung aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung nur schwerlich, wenn überhaupt, rückgängig gemacht werden kann und solche Mizellen die Lackqualität nachhaltig beeinträchtigen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "BESCHREIBUNG\nEs besteht somit ein Bedarf an verbesserten Verfahren, mit denen die Neigung einer Lackzusammensetzung zur Bildung von Lackdefekten, insbesondere von Kraterdefekten, Dellen und Fischaugen, behoben werden kann.",
+    "output": "DESCRIPTION\nThere is thus a need for improved processes with which the tendency of a coating composition to form coating defects, in particular crater defects, dents and fish eyes, can be eliminated."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "DESCRIPTION\nThere is thus a need for improved processes with which the tendency of a coating composition to form coating defects, in particular crater defects, dents and fish eyes, can be eliminated.",
+    "output": "BESCHREIBUNG\nEs besteht somit ein Bedarf an verbesserten Verfahren, mit denen die Neigung einer Lackzusammensetzung zur Bildung von Lackdefekten, insbesondere von Kraterdefekten, Dellen und Fischaugen, behoben werden kann."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Insbesondere besteht Bedarf an solchen Verfahren, die auch in der Lage sind, eine einmal erfolgte Mizellenbildung aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung dauerhaft rückgängig zu machen.",
+    "output": "In particular, there is a need for such processes which are also capable of permanently reversing a micelle formation once it has occurred from constituents in the coating composition which act as surfactants."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In particular, there is a need for such processes which are also capable of permanently reversing a micelle formation once it has occurred from constituents in the coating composition which act as surfactants.",
+    "output": "Insbesondere besteht Bedarf an solchen Verfahren, die auch in der Lage sind, eine einmal erfolgte Mizellenbildung aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung dauerhaft rückgängig zu machen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Diese Aufgabe wird durch ein Verfahren gemäß dem unabhängigen Patentanspruch 1 sowie durch eine Verwendung von Schallwellen gemäß dem unabhängigen Patentanspruch 10 gelöst. Weitere Ausführungsformen ergeben sich aus den abhängigen Ansprüchen sowie aus der folgenden Beschreibung.",
+    "output": "This task is solved by a method according to the independent patent claim 1 as well as by a use of sound waves according to the independent patent claim 10. Further embodiments result from the dependent claims as well as from the following description."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "This task is solved by a method according to the independent patent claim 1 as well as by a use of sound waves according to the independent patent claim 10. Further embodiments result from the dependent claims as well as from the following description.",
+    "output": "Diese Aufgabe wird durch ein Verfahren gemäß dem unabhängigen Patentanspruch 1 sowie durch eine Verwendung von Schallwellen gemäß dem unabhängigen Patentanspruch 10 gelöst. Weitere Ausführungsformen ergeben sich aus den abhängigen Ansprüchen sowie aus der folgenden Beschreibung."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Merkmale, die in Bezug auf das Verfahren beschrieben werden, können in Ausführungsformen der Verwendung umgesetzt sein und umgekehrt. Die in Bezug auf das Verfahren bereitgestellte Beschreibung trifft deshalb in analoger Weise auch auf die Verwendung zu.",
+    "output": "Features described with respect to the method may be implemented in embodiments of the use and vice versa. The description provided with respect to the method therefore also applies in an analogous manner to the use."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Features described with respect to the method may be implemented in embodiments of the use and vice versa. The description provided with respect to the method therefore also applies in an analogous manner to the use.",
+    "output": "Merkmale, die in Bezug auf das Verfahren beschrieben werden, können in Ausführungsformen der Verwendung umgesetzt sein und umgekehrt. Die in Bezug auf das Verfahren bereitgestellte Beschreibung trifft deshalb in analoger Weise auch auf die Verwendung zu."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einem ersten Aspekt wird ein Verfahren zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung bereitgestellt.",
+    "output": "According to a first aspect, there is provided a method of repairing a paint composition that tends to form paint defects upon curing."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a first aspect, there is provided a method of repairing a paint composition that tends to form paint defects upon curing.",
+    "output": "Gemäß einem ersten Aspekt wird ein Verfahren zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung bereitgestellt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Das Verfahren umfasst das Bereitstellen einer Sonotrode und eines Gefäßes und das Einsetzen der Sonotrode in das Gefäß. Das Verfahren umfasst ferner das Einbringen der Lackzusammensetzung in das Gefäß und das Betreiben der Sonotrode, so dass die Sonotrode für eine vorbestimmte Zeitdauer pro Masseneinheit der Lackzusammensetzung Schallwellen in die Lackzusammensetzung einbringt. Die Schallwellen wirken auf die Lackzusammensetzung ein und lösen vorhandene Cluster in der Lackzusammensetzung auf.",
+    "output": "The method comprises providing a sonotrode and a vessel, and inserting the sonotrode into the vessel. The method further comprises placing the varnish composition into the vessel and operating the sonotrode such that the sonotrode introduces sound waves into the varnish composition for a predetermined period of time per unit mass of the varnish composition. The sound waves act on the varnish composition and dissolve existing clusters in the varnish composition."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The method comprises providing a sonotrode and a vessel, and inserting the sonotrode into the vessel. The method further comprises placing the varnish composition into the vessel and operating the sonotrode such that the sonotrode introduces sound waves into the varnish composition for a predetermined period of time per unit mass of the varnish composition. The sound waves act on the varnish composition and dissolve existing clusters in the varnish composition.",
+    "output": "Das Verfahren umfasst das Bereitstellen einer Sonotrode und eines Gefäßes und das Einsetzen der Sonotrode in das Gefäß. Das Verfahren umfasst ferner das Einbringen der Lackzusammensetzung in das Gefäß und das Betreiben der Sonotrode, so dass die Sonotrode für eine vorbestimmte Zeitdauer pro Masseneinheit der Lackzusammensetzung Schallwellen in die Lackzusammensetzung einbringt. Die Schallwellen wirken auf die Lackzusammensetzung ein und lösen vorhandene Cluster in der Lackzusammensetzung auf."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Lackzusammensetzungen bilden oftmals nach längerer Lagerung Cluster von Lackpartikeln, d.h. von Lackpolymeren. Cluster von Lackpartikel können somit auch als sich assoziierende Lackpolymere beschrieben werden. Zusätzlich können sich in Lackzusammensetzungen, beispielsweise, wie im Stand der Technik bekannt, auch Mizellen aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung bilden.",
+    "output": "Paint compositions often form clusters of paint particles, i.e. paint polymers, after prolonged storage. Clusters of paint particles can thus also be described as associating paint polymers. In addition, micelles of constituents acting as surfactants can also form in paint compositions, for example, as known in the prior art."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Paint compositions often form clusters of paint particles, i.e. paint polymers, after prolonged storage. Clusters of paint particles can thus also be described as associating paint polymers. In addition, micelles of constituents acting as surfactants can also form in paint compositions, for example, as known in the prior art.",
+    "output": "Lackzusammensetzungen bilden oftmals nach längerer Lagerung Cluster von Lackpartikeln, d.h. von Lackpolymeren. Cluster von Lackpartikel können somit auch als sich assoziierende Lackpolymere beschrieben werden. Zusätzlich können sich in Lackzusammensetzungen, beispielsweise, wie im Stand der Technik bekannt, auch Mizellen aus als Tensid wirkenden Bestandteilen in der Lackzusammensetzung bilden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Allen diesen in Lackzusammensetzungen auftretenden Inhomogenitäten ist gemein, dass sie beim Aushärten der Lackzusammensetzung zu Lackdefekten wie Kraterdefekten, Dellen und/oder Fischaugen führen können. Um diese Lackdefekte zu vermeiden, muss die Clusterbildung und/oder Mizellenbildung rückgängig gemacht werden.",
+    "output": "Common to all these inhomogeneities occurring in paint compositions is that they can lead to paint defects such as crater defects, dents and/or fish eyes when the paint composition cures. To avoid these resist defects, the cluster formation and/or micelle formation must be reversed."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Common to all these inhomogeneities occurring in paint compositions is that they can lead to paint defects such as crater defects, dents and/or fish eyes when the paint composition cures. To avoid these resist defects, the cluster formation and/or micelle formation must be reversed.",
+    "output": "Allen diesen in Lackzusammensetzungen auftretenden Inhomogenitäten ist gemein, dass sie beim Aushärten der Lackzusammensetzung zu Lackdefekten wie Kraterdefekten, Dellen und/oder Fischaugen führen können. Um diese Lackdefekte zu vermeiden, muss die Clusterbildung und/oder Mizellenbildung rückgängig gemacht werden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Sonotrode ist ein Werkzeug, das durch Einleiten von mechanischen Schwingungen in Resonanzschwingung versetzt wird. Dabei kann jede handelsüblich geeignete Sonotrode verwendet werden, die in der Lage ist, Schallwellen unterschiedlicher Frequenzen zu erzeugen.",
+    "output": "The sonotrode is a tool that is set into resonant vibration by the introduction of mechanical oscillations. Any commercially suitable sonotrode capable of generating sound waves of different frequencies can be used."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The sonotrode is a tool that is set into resonant vibration by the introduction of mechanical oscillations. Any commercially suitable sonotrode capable of generating sound waves of different frequencies can be used.",
+    "output": "Die Sonotrode ist ein Werkzeug, das durch Einleiten von mechanischen Schwingungen in Resonanzschwingung versetzt wird. Dabei kann jede handelsüblich geeignete Sonotrode verwendet werden, die in der Lage ist, Schallwellen unterschiedlicher Frequenzen zu erzeugen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Beispielsweise kann die Sonotrode eine handelsübliche Rechteck-Stufe, eine Sonotrode mit katenoidaler Form oder eine Zylinder-Stufe sein. Diese Aufzählung ist jedoch lediglich beispielhaft und jede geeignete Sonotrode kann für das Verfahren verwendet werden.",
+    "output": "For example, the sonotrode may be a commercially available rectangular stage, a sonotrode with a catenoid shape, or a cylindrical stage. However, this list is merely exemplary and any suitable sonotrode can be used for the method."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "For example, the sonotrode may be a commercially available rectangular stage, a sonotrode with a catenoid shape, or a cylindrical stage. However, this list is merely exemplary and any suitable sonotrode can be used for the method.",
+    "output": "Beispielsweise kann die Sonotrode eine handelsübliche Rechteck-Stufe, eine Sonotrode mit katenoidaler Form oder eine Zylinder-Stufe sein. Diese Aufzählung ist jedoch lediglich beispielhaft und jede geeignete Sonotrode kann für das Verfahren verwendet werden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Durch das Betreiben der Sonotrode in der Lackzusammensetzung (d.h. in dem Gefäß mit der Lackzusammensetzung), werden Schallwellen in der Lackzusammensetzung erzeugt, welche die Lackpartikel in mechanische Schwingung oder Vibrationen versetzen.",
+    "output": "By operating the sonotrode in the paint composition (i.e., in the vessel containing the paint composition), sound waves are generated in the paint composition which cause the paint particles to mechanically oscillate or vibrate."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "By operating the sonotrode in the paint composition (i.e., in the vessel containing the paint composition), sound waves are generated in the paint composition which cause the paint particles to mechanically oscillate or vibrate.",
+    "output": "Durch das Betreiben der Sonotrode in der Lackzusammensetzung (d.h. in dem Gefäß mit der Lackzusammensetzung), werden Schallwellen in der Lackzusammensetzung erzeugt, welche die Lackpartikel in mechanische Schwingung oder Vibrationen versetzen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Diese Schwingungen führen bei geeigneter Wahl der Amplitude, Frequenz und Zeitdauer (d.h. bei geeigneter Wahl der zugeführten Energie) dazu, dass die Cluster von Lackpartikeln und/oder die zuvor beschriebenen Mizellen, sich auflösen und die Lackzusammensetzung wieder homogenisiert wird, so dass beim Aushärten der Lackzusammensetzung keine Lackdefekte mehr entstehen.",
+    "output": "These vibrations, if the amplitude, frequency and time duration are suitably chosen (i.e., if the energy supplied is suitably chosen), cause the clusters of varnish particles and/or the previously described micelles, to dissolve and the varnish composition to be homogenized again, so that no more varnish defects occur when the varnish composition cures."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "These vibrations, if the amplitude, frequency and time duration are suitably chosen (i.e., if the energy supplied is suitably chosen), cause the clusters of varnish particles and/or the previously described micelles, to dissolve and the varnish composition to be homogenized again, so that no more varnish defects occur when the varnish composition cures.",
+    "output": "Diese Schwingungen führen bei geeigneter Wahl der Amplitude, Frequenz und Zeitdauer (d.h. bei geeigneter Wahl der zugeführten Energie) dazu, dass die Cluster von Lackpartikeln und/oder die zuvor beschriebenen Mizellen, sich auflösen und die Lackzusammensetzung wieder homogenisiert wird, so dass beim Aushärten der Lackzusammensetzung keine Lackdefekte mehr entstehen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Da die Wirkung der Schallwellen auf die Lackzusammensetzung von der eingebrachten Energie abhängig ist, ist die Zeitdauer zum Betreiben der Sonotrode von der zu reparierenden Menge der Lackzusammensetzung abhängig. Die geeignete Wahl der Parameter wurde in Versuchen ermittelt, wie weiter unten beschrieben.",
+    "output": "Since the effect of the sound waves on the paint composition depends on the energy introduced, the time required to operate the sonotrode depends on the amount of paint composition to be repaired. The appropriate choice of parameters was determined in tests, as described below."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Since the effect of the sound waves on the paint composition depends on the energy introduced, the time required to operate the sonotrode depends on the amount of paint composition to be repaired. The appropriate choice of parameters was determined in tests, as described below.",
+    "output": "Da die Wirkung der Schallwellen auf die Lackzusammensetzung von der eingebrachten Energie abhängig ist, ist die Zeitdauer zum Betreiben der Sonotrode von der zu reparierenden Menge der Lackzusammensetzung abhängig. Die geeignete Wahl der Parameter wurde in Versuchen ermittelt, wie weiter unten beschrieben."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer Ausführungsform ist das Gefäß eine Durchflusszelle mit einer ersten Öffnung und einer zweiten Öffnung. Das Einsetzen der Sonotrode erfolgt in eine entsprechende Einsetzöffnung in der Durchflusszelle.",
+    "output": "According to one embodiment, the vessel is a flow cell having a first opening and a second opening. Insertion of the horn is into a corresponding insertion opening in the flow cell."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to one embodiment, the vessel is a flow cell having a first opening and a second opening. Insertion of the horn is into a corresponding insertion opening in the flow cell.",
+    "output": "Gemäß einer Ausführungsform ist das Gefäß eine Durchflusszelle mit einer ersten Öffnung und einer zweiten Öffnung. Das Einsetzen der Sonotrode erfolgt in eine entsprechende Einsetzöffnung in der Durchflusszelle."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Das Einbringen der Lackzusammensetzung in das Gefäß erfolgt durch Pumpen der Lackzusammensetzung durch die Durchflusszelle von der ersten Öffnung zu der zweiten Öffnung, so dass die Lackzusammensetzung an der ersten Öffnung in die Durchflusszelle eintritt und an der zweiten Öffnung aus der Durchflusszelle austritt.",
+    "output": "Insertion of the coating composition into the vessel is accomplished by pumping the coating composition through the flow cell from the first opening to the second opening, such that the coating composition enters the flow cell at the first opening and exits the flow cell at the second opening."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Insertion of the coating composition into the vessel is accomplished by pumping the coating composition through the flow cell from the first opening to the second opening, such that the coating composition enters the flow cell at the first opening and exits the flow cell at the second opening.",
+    "output": "Das Einbringen der Lackzusammensetzung in das Gefäß erfolgt durch Pumpen der Lackzusammensetzung durch die Durchflusszelle von der ersten Öffnung zu der zweiten Öffnung, so dass die Lackzusammensetzung an der ersten Öffnung in die Durchflusszelle eintritt und an der zweiten Öffnung aus der Durchflusszelle austritt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Sonotrode ist so in der Durchflusszelle angeordnet, dass die Lackzusammensetzung beim Passieren der Durchflusszelle mit der Sonotrode in Kontakt kommt, wobei die Sonotrode Schallwellen für die vorbestimmte Zeitdauer in entsprechende Volumenelemente der Lackzusammensetzung einbringt. Die vorbestimmte Zeitdauer korrespondiert mit einer entsprechenden Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle.",
+    "output": "The sonotrode is arranged in the flow cell such that the varnish composition contacts the sonotrode as it passes through the flow cell, wherein the sonotrode introduces sound waves into corresponding volume elements of the varnish composition for the predetermined time period. The predetermined time period corresponds to a corresponding flow rate of the coating composition through the flow cell."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The sonotrode is arranged in the flow cell such that the varnish composition contacts the sonotrode as it passes through the flow cell, wherein the sonotrode introduces sound waves into corresponding volume elements of the varnish composition for the predetermined time period. The predetermined time period corresponds to a corresponding flow rate of the coating composition through the flow cell.",
+    "output": "Die Sonotrode ist so in der Durchflusszelle angeordnet, dass die Lackzusammensetzung beim Passieren der Durchflusszelle mit der Sonotrode in Kontakt kommt, wobei die Sonotrode Schallwellen für die vorbestimmte Zeitdauer in entsprechende Volumenelemente der Lackzusammensetzung einbringt. Die vorbestimmte Zeitdauer korrespondiert mit einer entsprechenden Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Durchflusszelle definiert eine Kavität, welche durch die erste Öffnung und die zweite Öffnung zugänglich ist. Die Einsetzöffnung für die Sonotrode ist so in der Durchflusszelle angeordnet, dass die Sonotrode sich in eingesetztem Zustand innerhalb der Kavität befindet.",
+    "output": "The flow cell defines a cavity which is accessible through the first opening and the second opening. The insertion opening for the sonotrode is arranged in the flow cell such that the sonotrode is located within the cavity when inserted."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The flow cell defines a cavity which is accessible through the first opening and the second opening. The insertion opening for the sonotrode is arranged in the flow cell such that the sonotrode is located within the cavity when inserted.",
+    "output": "Die Durchflusszelle definiert eine Kavität, welche durch die erste Öffnung und die zweite Öffnung zugänglich ist. Die Einsetzöffnung für die Sonotrode ist so in der Durchflusszelle angeordnet, dass die Sonotrode sich in eingesetztem Zustand innerhalb der Kavität befindet."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die erste Öffnung und die zweite Öffnung sind so in der Durchflusszelle angeordnet, dass die Lackzusammensetzung, wenn diese von der ersten Öffnung zu der zweiten Öffnung durch die Kavität gepumpt wird, die eingesetzte Sonotrode passiert und so in Kontakt mit der Sonotrode kommt. Dadurch kann die Sonotrode, wie oben beschrieben, entsprechende Schallwellen in die Lackzusammensetzung, bzw. in die entsprechenden Volumenelemente der Lackzusammensetzung, einbringen. Die Zeitdauer, für welche Schallwellen in die Lackzusammensetzung eingebracht werden, hängt dabei von der Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle vorbei an der Sonotrode ab.",
+    "output": "The first opening and the second opening are arranged in the flow cell such that when the coating composition is pumped through the cavity from the first opening to the second opening, the coating composition passes through the inserted sonotrode and thus comes into contact with the sonotrode. This allows the sonotrode to introduce corresponding sound waves into the coating composition, or into the corresponding volume elements of the coating composition, as described above. The time period for which sound waves are introduced into the coating composition depends on the flow rate of the coating composition through the flow cell past the sonotrode."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The first opening and the second opening are arranged in the flow cell such that when the coating composition is pumped through the cavity from the first opening to the second opening, the coating composition passes through the inserted sonotrode and thus comes into contact with the sonotrode. This allows the sonotrode to introduce corresponding sound waves into the coating composition, or into the corresponding volume elements of the coating composition, as described above. The time period for which sound waves are introduced into the coating composition depends on the flow rate of the coating composition through the flow cell past the sonotrode.",
+    "output": "Die erste Öffnung und die zweite Öffnung sind so in der Durchflusszelle angeordnet, dass die Lackzusammensetzung, wenn diese von der ersten Öffnung zu der zweiten Öffnung durch die Kavität gepumpt wird, die eingesetzte Sonotrode passiert und so in Kontakt mit der Sonotrode kommt. Dadurch kann die Sonotrode, wie oben beschrieben, entsprechende Schallwellen in die Lackzusammensetzung, bzw. in die entsprechenden Volumenelemente der Lackzusammensetzung, einbringen. Die Zeitdauer, für welche Schallwellen in die Lackzusammensetzung eingebracht werden, hängt dabei von der Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle vorbei an der Sonotrode ab."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die gesamte durch die Schallwellen in die Lackzusammensetzung eingebrachte Schwingungsenergie verteilt sich auf die Lackpartikel in der Lackzusammensetzung. Falls zu viel Energie pro Masseeinheit bzw. Volumenelement der Lackzusammensetzung eingebracht wird, kann dies zu einer Zerstörung der Lackzusammensetzung führen. Falls zu wenig Energie eingebracht wird, führt dies zu einer ungenügenden Auflösung der Cluster- und/oder Mizellenbildung.",
+    "output": "The total vibration energy introduced into the coating composition by the sound waves is distributed among the coating particles in the coating composition. If too much energy is introduced per unit mass or volume element of the paint composition, this can lead to destruction of the paint composition. If too little energy is introduced, this will lead to insufficient dissolution of the cluster and/or micelle formation."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The total vibration energy introduced into the coating composition by the sound waves is distributed among the coating particles in the coating composition. If too much energy is introduced per unit mass or volume element of the paint composition, this can lead to destruction of the paint composition. If too little energy is introduced, this will lead to insufficient dissolution of the cluster and/or micelle formation.",
+    "output": "Die gesamte durch die Schallwellen in die Lackzusammensetzung eingebrachte Schwingungsenergie verteilt sich auf die Lackpartikel in der Lackzusammensetzung. Falls zu viel Energie pro Masseeinheit bzw. Volumenelement der Lackzusammensetzung eingebracht wird, kann dies zu einer Zerstörung der Lackzusammensetzung führen. Falls zu wenig Energie eingebracht wird, führt dies zu einer ungenügenden Auflösung der Cluster- und/oder Mizellenbildung."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer Ausführungsform der vorliegenden Erfindung beträgt die vorbestimmte Zeitdauer pro Masseeinheit zwischen 50 s/kg und 10000 s/kg. Bevorzugt beträgt die vorbestimmte Zeitdauer pro Masseeinheit zwischen 60 s/kg und 2000 s/kg, weiter bevorzugt zwischen 100 s/kg und 1000 s/kg und am meisten bevorzugt zwischen 150 s/kg und 800 s/kg.",
+    "output": "According to one embodiment of the present invention, the predetermined time duration per unit mass is between 50 s/kg and 10000 s/kg. More preferably, the predetermined time duration per unit mass is between 60 s/kg and 2000 s/kg, further preferably between 100 s/kg and 1000 s/kg, and most preferably between 150 s/kg and 800 s/kg."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to one embodiment of the present invention, the predetermined time duration per unit mass is between 50 s/kg and 10000 s/kg. More preferably, the predetermined time duration per unit mass is between 60 s/kg and 2000 s/kg, further preferably between 100 s/kg and 1000 s/kg, and most preferably between 150 s/kg and 800 s/kg.",
+    "output": "Gemäß einer Ausführungsform der vorliegenden Erfindung beträgt die vorbestimmte Zeitdauer pro Masseeinheit zwischen 50 s/kg und 10000 s/kg. Bevorzugt beträgt die vorbestimmte Zeitdauer pro Masseeinheit zwischen 60 s/kg und 2000 s/kg, weiter bevorzugt zwischen 100 s/kg und 1000 s/kg und am meisten bevorzugt zwischen 150 s/kg und 800 s/kg."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Bei der Verwendung einer Durchflusszelle als Gefäß oder Behälter für die Lackzusammensetzung ist die Zeitdauer pro Masseeinheit durch die Durchflussgeschwindigkeit der Lackzusammensetzung definiert. Eine höhere Durchflussgeschwindigkeit führt zu einer geringeren Verweilzeit der jeweiligen Masseeinheiten in der Durchflusszelle und damit zu einer geringeren eingebrachten Energie.",
+    "output": "When using a flow cell as a vessel or container for the coating composition, the time period per unit mass is defined by the flow rate of the coating composition. A higher flow rate leads to a shorter residence time of the respective mass units in the flow cell and thus to a lower introduced energy."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "When using a flow cell as a vessel or container for the coating composition, the time period per unit mass is defined by the flow rate of the coating composition. A higher flow rate leads to a shorter residence time of the respective mass units in the flow cell and thus to a lower introduced energy.",
+    "output": "Bei der Verwendung einer Durchflusszelle als Gefäß oder Behälter für die Lackzusammensetzung ist die Zeitdauer pro Masseeinheit durch die Durchflussgeschwindigkeit der Lackzusammensetzung definiert. Eine höhere Durchflussgeschwindigkeit führt zu einer geringeren Verweilzeit der jeweiligen Masseeinheiten in der Durchflusszelle und damit zu einer geringeren eingebrachten Energie."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform beträgt die vorbestimmte Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle zwischen 0,1 g/s und 20 g/s. Bevorzugt beträgt die vorbestimmte Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle zwischen 0,5 g/s und 15 g/s noch weiter bevorzugt zwischen 1,0 g/s und 10 g/s und am meisten bevorzugt zwischen 1,2 g/s und 7 g/s. Diese Bereiche gelten sowohl für entsprechende kleinmaßstäbliche Laboranlagen und sind vom Fachmann ohne Probleme auf der Anwendung entsprechenden Dimensionen in großtechnischen Anlagen extrapolierbar.",
+    "output": "According to a further embodiment, the predetermined flow rate of the coating composition through the flow cell is between 0.1 g/s and 20 g/s. More preferably, the predetermined flow rate of the paint composition through the flow cell is between 0.5 g/s and 15 g/s still further preferably between 1.0 g/s and 10 g/s and most preferably between 1.2 g/s and 7 g/s. These ranges apply both to corresponding small-scale laboratory plants and can be extrapolated by the skilled person without problems to the application of corresponding dimensions in large-scale plants."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, the predetermined flow rate of the coating composition through the flow cell is between 0.1 g/s and 20 g/s. More preferably, the predetermined flow rate of the paint composition through the flow cell is between 0.5 g/s and 15 g/s still further preferably between 1.0 g/s and 10 g/s and most preferably between 1.2 g/s and 7 g/s. These ranges apply both to corresponding small-scale laboratory plants and can be extrapolated by the skilled person without problems to the application of corresponding dimensions in large-scale plants.",
+    "output": "Gemäß einer weiteren Ausführungsform beträgt die vorbestimmte Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle zwischen 0,1 g/s und 20 g/s. Bevorzugt beträgt die vorbestimmte Durchflussgeschwindigkeit der Lackzusammensetzung durch die Durchflusszelle zwischen 0,5 g/s und 15 g/s noch weiter bevorzugt zwischen 1,0 g/s und 10 g/s und am meisten bevorzugt zwischen 1,2 g/s und 7 g/s. Diese Bereiche gelten sowohl für entsprechende kleinmaßstäbliche Laboranlagen und sind vom Fachmann ohne Probleme auf der Anwendung entsprechenden Dimensionen in großtechnischen Anlagen extrapolierbar."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform umfasst das Verfahren ferner das Temperieren der Lackzusammensetzung auf eine Temperatur zwischen 5 °C und der für die Lackzusammensetzung zulässige Maximaltemperatur vor dem Einbringen der Lackzusammensetzung in das Gefäß, beispielsweise bis zu 60 °C, bis zu 50 °C oder bis zu 40 °C. Bevorzugt wird das erfindungsgemäße Verfahren im Bereich von 5 bis 25 °C, besonders bevorzugt bei Raumtemperatur im Bereich von 20 bis 25 °C durchgeführt.",
+    "output": "According to a further embodiment, the process further comprises tempering the coating composition to a temperature between 5 °C and the maximum temperature permissible for the coating composition prior to introducing the coating composition into the vessel, for example up to 60 °C, up to 50 °C or up to 40 °C. Preferably, the process according to the invention is carried out in the range from 5 to 25 °C, particularly preferably at room temperature in the range from 20 to 25 °C."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, the process further comprises tempering the coating composition to a temperature between 5 °C and the maximum temperature permissible for the coating composition prior to introducing the coating composition into the vessel, for example up to 60 °C, up to 50 °C or up to 40 °C. Preferably, the process according to the invention is carried out in the range from 5 to 25 °C, particularly preferably at room temperature in the range from 20 to 25 °C.",
+    "output": "Gemäß einer weiteren Ausführungsform umfasst das Verfahren ferner das Temperieren der Lackzusammensetzung auf eine Temperatur zwischen 5 °C und der für die Lackzusammensetzung zulässige Maximaltemperatur vor dem Einbringen der Lackzusammensetzung in das Gefäß, beispielsweise bis zu 60 °C, bis zu 50 °C oder bis zu 40 °C. Bevorzugt wird das erfindungsgemäße Verfahren im Bereich von 5 bis 25 °C, besonders bevorzugt bei Raumtemperatur im Bereich von 20 bis 25 °C durchgeführt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Das Einbringen von Energie in die Lackzusammensetzung durch die Schallwellen führt zu einer Erwärmung der Lackzusammensetzung. Eine zu hohe Temperatur kann die Lackzusammensetzung dauerhaft und irreparabel beschädigen. Um eine optimale Wirkung der Auflösung der Cluster von Lackpartikeln und/oder Mizellen zu gewährleisten, ohne die Lackzusammensetzung zu beschädigen, kann die Lackzusammensetzung vor dem Einbringen in das Gefäß temperiert werden, beispielsweise auf eine Temperatur im Bereich von 5 bis 60 °C, bevorzugt von 5 bis 50°C, noch bevorzugter von 10 bis 40 °C, und besonders bevorzugt von 20 bis 25 °C.",
+    "output": "The introduction of energy into the coating composition by the sound waves causes the coating composition to heat up. Too high a temperature can permanently and irreparably damage the varnish composition. To ensure an optimal effect of dissolving the clusters of varnish particles and/or micelles without damaging the varnish composition, the varnish composition can be tempered before being introduced into the vessel, for example to a temperature in the range of from 5 to 60 °C, preferably from 5 to 50 °C, more preferably from 10 to 40 °C, and particularly preferably from 20 to 25 °C."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The introduction of energy into the coating composition by the sound waves causes the coating composition to heat up. Too high a temperature can permanently and irreparably damage the varnish composition. To ensure an optimal effect of dissolving the clusters of varnish particles and/or micelles without damaging the varnish composition, the varnish composition can be tempered before being introduced into the vessel, for example to a temperature in the range of from 5 to 60 °C, preferably from 5 to 50 °C, more preferably from 10 to 40 °C, and particularly preferably from 20 to 25 °C.",
+    "output": "Das Einbringen von Energie in die Lackzusammensetzung durch die Schallwellen führt zu einer Erwärmung der Lackzusammensetzung. Eine zu hohe Temperatur kann die Lackzusammensetzung dauerhaft und irreparabel beschädigen. Um eine optimale Wirkung der Auflösung der Cluster von Lackpartikeln und/oder Mizellen zu gewährleisten, ohne die Lackzusammensetzung zu beschädigen, kann die Lackzusammensetzung vor dem Einbringen in das Gefäß temperiert werden, beispielsweise auf eine Temperatur im Bereich von 5 bis 60 °C, bevorzugt von 5 bis 50°C, noch bevorzugter von 10 bis 40 °C, und besonders bevorzugt von 20 bis 25 °C."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Lackzusammensetzung kann jedoch auch gleichzeitig mit dem Betreiben der Sonotrode auf der gewünschten Temperatur gehalten werden, beispielsweise, indem das Gefäß in einem entsprechend temperierten Wasserbad gehalten wird oder durch jede andere geeignete Vorrichtung auf Temperatur gehalten wird. Die dabei anzuwendenden beispielhaften und bevorzugten Temperaturbereiche sind dieselben wie oben für die Lackzusammensetzung vor dem Einbringen in das Gefäß beschrieben.",
+    "output": "However, the varnish composition may also be maintained at the desired temperature simultaneously with the operation of the sonotrode, for example, by maintaining the vessel in an appropriately temperature-controlled water bath or by any other suitable device. The exemplary and preferred temperature ranges to be used in this regard are the same as described above for the varnish composition prior to introduction into the vessel."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "However, the varnish composition may also be maintained at the desired temperature simultaneously with the operation of the sonotrode, for example, by maintaining the vessel in an appropriately temperature-controlled water bath or by any other suitable device. The exemplary and preferred temperature ranges to be used in this regard are the same as described above for the varnish composition prior to introduction into the vessel.",
+    "output": "Die Lackzusammensetzung kann jedoch auch gleichzeitig mit dem Betreiben der Sonotrode auf der gewünschten Temperatur gehalten werden, beispielsweise, indem das Gefäß in einem entsprechend temperierten Wasserbad gehalten wird oder durch jede andere geeignete Vorrichtung auf Temperatur gehalten wird. Die dabei anzuwendenden beispielhaften und bevorzugten Temperaturbereiche sind dieselben wie oben für die Lackzusammensetzung vor dem Einbringen in das Gefäß beschrieben."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform erfolgt das Temperieren der Lackzusammensetzung durch das Leiten eines entsprechend temperierten Temperierfluidstroms durch eine Temperierkavität des Gefäßes.",
+    "output": "According to a further embodiment, tempering of the coating composition is performed by passing an appropriately tempered stream of tempering fluid through a tempering cavity of the vessel."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, tempering of the coating composition is performed by passing an appropriately tempered stream of tempering fluid through a tempering cavity of the vessel.",
+    "output": "Gemäß einer weiteren Ausführungsform erfolgt das Temperieren der Lackzusammensetzung durch das Leiten eines entsprechend temperierten Temperierfluidstroms durch eine Temperierkavität des Gefäßes."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Bei einer solchen Temperierkavität kann es sich beispielsweise um eine Kavität in den Wänden des Gefäßes, beispielsweise, in entsprechenden Ausführungsformen, in den Wänden einer Durchflusszelle handeln, welche mit einem entsprechend temperierten Fluid, wie beispielsweise Wasser, geflutet werden kann. Auf diese Weise kann das Temperieren der Lackzusammensetzung gleichzeitig mit dem Anwenden der Schallwellen, insbesondere auch während des Pumpens der Lackzusammensetzung durch eine Durchflusszelle in einem gemeinsamen Schritt erfolgen. Ein vorheriges Temperieren ist somit nicht mehr nötig. Die Verwendung einer solchen Temperaturkavität, die die Lackzusammensetzung konstant auf einer vorbestimmten Temperatur oder in einem vorbestimmten Temperaturbereich hält, ist bevorzugt, da so besser eine gleichmäßige Behandlung der gesamten über eine bestimmte Zeitdauer durch das Gefäß strömenden Lackzusammensetzung unter konstanten Bedingungen gewährleistet wird,",
+    "output": "Such a tempering cavity may be, for example, a cavity in the walls of the vessel, for example, in corresponding embodiments, in the walls of a flow cell, which may be flooded with a suitably tempered fluid, such as water. In this way, the tempering of the paint composition can be performed simultaneously with the application of the sound waves, in particular also during the pumping of the paint composition through a flow cell in a common step. Thus, prior tempering is no longer necessary. The use of such a temperature cavity, which keeps the paint composition constantly at a predetermined temperature or in a predetermined temperature range, is preferred, since this better ensures a uniform treatment of the entire paint composition flowing through the vessel over a certain period of time under constant conditions,"
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Such a tempering cavity may be, for example, a cavity in the walls of the vessel, for example, in corresponding embodiments, in the walls of a flow cell, which may be flooded with a suitably tempered fluid, such as water. In this way, the tempering of the paint composition can be performed simultaneously with the application of the sound waves, in particular also during the pumping of the paint composition through a flow cell in a common step. Thus, prior tempering is no longer necessary. The use of such a temperature cavity, which keeps the paint composition constantly at a predetermined temperature or in a predetermined temperature range, is preferred, since this better ensures a uniform treatment of the entire paint composition flowing through the vessel over a certain period of time under constant conditions,",
+    "output": "Bei einer solchen Temperierkavität kann es sich beispielsweise um eine Kavität in den Wänden des Gefäßes, beispielsweise, in entsprechenden Ausführungsformen, in den Wänden einer Durchflusszelle handeln, welche mit einem entsprechend temperierten Fluid, wie beispielsweise Wasser, geflutet werden kann. Auf diese Weise kann das Temperieren der Lackzusammensetzung gleichzeitig mit dem Anwenden der Schallwellen, insbesondere auch während des Pumpens der Lackzusammensetzung durch eine Durchflusszelle in einem gemeinsamen Schritt erfolgen. Ein vorheriges Temperieren ist somit nicht mehr nötig. Die Verwendung einer solchen Temperaturkavität, die die Lackzusammensetzung konstant auf einer vorbestimmten Temperatur oder in einem vorbestimmten Temperaturbereich hält, ist bevorzugt, da so besser eine gleichmäßige Behandlung der gesamten über eine bestimmte Zeitdauer durch das Gefäß strömenden Lackzusammensetzung unter konstanten Bedingungen gewährleistet wird,"
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform der vorliegenden Erfindung erfolgt das Betreiben der Sonotrode mit einer Frequenz zwischen 0,1 KHz und 1000 kHz, beispielsweise zwischen 1 kHz und 500 kHz oder zwischen 2 kHz und 200 kHz, bevorzugt zwischen 5 kHz und 100 kHz, und besonders bevorzugt zwischen 10 kHz und 40 kHz, wobei die Sonotrode entsprechende Schallwellen in der Lackzusammensetzung erzeugt.",
+    "output": "According to another embodiment of the present invention, the sonotrode is operated at a frequency between 0.1 KHz and 1000 kHz, for example between 1 kHz and 500 kHz or between 2 kHz and 200 kHz, preferably between 5 kHz and 100 kHz, and more preferably between 10 kHz and 40 kHz, wherein the sonotrode generates corresponding sound waves in the coating composition."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to another embodiment of the present invention, the sonotrode is operated at a frequency between 0.1 KHz and 1000 kHz, for example between 1 kHz and 500 kHz or between 2 kHz and 200 kHz, preferably between 5 kHz and 100 kHz, and more preferably between 10 kHz and 40 kHz, wherein the sonotrode generates corresponding sound waves in the coating composition.",
+    "output": "Gemäß einer weiteren Ausführungsform der vorliegenden Erfindung erfolgt das Betreiben der Sonotrode mit einer Frequenz zwischen 0,1 KHz und 1000 kHz, beispielsweise zwischen 1 kHz und 500 kHz oder zwischen 2 kHz und 200 kHz, bevorzugt zwischen 5 kHz und 100 kHz, und besonders bevorzugt zwischen 10 kHz und 40 kHz, wobei die Sonotrode entsprechende Schallwellen in der Lackzusammensetzung erzeugt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Um eine optimale Wirkung des Verfahrens zu gewährleisten, sollte die Sonotrode mit einer Frequenz nahe der Resonanz der Lackzusammensetzung, d.h. mit oder zumindest im Bereich der Schwingungsresonanz der Lackpartikel, betrieben werden. Die Schwingungsresonanz einer Lackzusammensetzung ist unter anderem abhängig von den in einer Lackzusammensetzung vorhandenen funktionalen Gruppen und variiert daher naturgemäß etwas zwischen verschiedenen Lackzusammensetzungen. Der Fachmann kann bei Bedarf die für eine gegebene Lackzusammensetzung anwendbare Resonanzfrequenz aber einfach durch einen Vorversuch bestimmen. Es ist jedoch auch denkbar, die Sonotrode mit anderen Frequenzen, d.h. nicht der Resonanzfrequenz, zu betreiben und die verbleibenden Parameter (z.B. Leistung, Amplitude, Zeit) entsprechend anzupassen, um den gewünschten Energieeintrag in die Lackzusammensetzung zu erhalten.",
+    "output": "To ensure optimum effect of the method, the sonotrode should be operated at a frequency close to the resonance of the paint composition, i.e. with or at least in the range of the vibrational resonance of the paint particles. The vibrational resonance of a paint composition depends, among other things, on the functional groups present in a paint composition and therefore naturally varies somewhat between different paint compositions. However, if necessary, the skilled person can easily determine the resonant frequency applicable to a given paint composition by performing a preliminary test. However, it is also conceivable to operate the horn at other frequencies, i.e., not the resonant frequency, and adjust the remaining parameters (e.g., power, amplitude, time) accordingly to obtain the desired energy input into the resist composition."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "To ensure optimum effect of the method, the sonotrode should be operated at a frequency close to the resonance of the paint composition, i.e. with or at least in the range of the vibrational resonance of the paint particles. The vibrational resonance of a paint composition depends, among other things, on the functional groups present in a paint composition and therefore naturally varies somewhat between different paint compositions. However, if necessary, the skilled person can easily determine the resonant frequency applicable to a given paint composition by performing a preliminary test. However, it is also conceivable to operate the horn at other frequencies, i.e., not the resonant frequency, and adjust the remaining parameters (e.g., power, amplitude, time) accordingly to obtain the desired energy input into the resist composition.",
+    "output": "Um eine optimale Wirkung des Verfahrens zu gewährleisten, sollte die Sonotrode mit einer Frequenz nahe der Resonanz der Lackzusammensetzung, d.h. mit oder zumindest im Bereich der Schwingungsresonanz der Lackpartikel, betrieben werden. Die Schwingungsresonanz einer Lackzusammensetzung ist unter anderem abhängig von den in einer Lackzusammensetzung vorhandenen funktionalen Gruppen und variiert daher naturgemäß etwas zwischen verschiedenen Lackzusammensetzungen. Der Fachmann kann bei Bedarf die für eine gegebene Lackzusammensetzung anwendbare Resonanzfrequenz aber einfach durch einen Vorversuch bestimmen. Es ist jedoch auch denkbar, die Sonotrode mit anderen Frequenzen, d.h. nicht der Resonanzfrequenz, zu betreiben und die verbleibenden Parameter (z.B. Leistung, Amplitude, Zeit) entsprechend anzupassen, um den gewünschten Energieeintrag in die Lackzusammensetzung zu erhalten."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform beeinflusst das Betreiben der Sonotrode mit einer Amplitude bezogen auf den Maximalausschlag zwischen 10% und 100% den Energieeintrag. Die Sonotrode erzeugt dabei entsprechende Schallwellen mit unterschiedlichen Intensitäten in der Lackzusammensetzung.",
+    "output": "According to a further embodiment, operating the sonotrode with an amplitude related to the maximum deflection between 10% and 100% influences the energy input. The sonotrode generates corresponding sound waves with different intensities in the coating composition."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, operating the sonotrode with an amplitude related to the maximum deflection between 10% and 100% influences the energy input. The sonotrode generates corresponding sound waves with different intensities in the coating composition.",
+    "output": "Gemäß einer weiteren Ausführungsform beeinflusst das Betreiben der Sonotrode mit einer Amplitude bezogen auf den Maximalausschlag zwischen 10% und 100% den Energieeintrag. Die Sonotrode erzeugt dabei entsprechende Schallwellen mit unterschiedlichen Intensitäten in der Lackzusammensetzung."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Bei handelsüblichen Sonotroden wird die Leistungsabgabe als Bruchteil der maximal möglichen Amplitude (Maximalausschlag) gesteuert. Die Leistungsabgabe kann also durch Anpassung dieses Parameters gesteuert werden. Da die Wirkung des Verfahrens durch den Gesamtenergieeintrag festgelegt wird, hängt die nötige Einstellung der Amplitude jedoch zusätzlich von den verbleibenden Parametern, d.h. z.B. von der Amplitude und der Zeit (direkt gesteuert oder indirekt durch die Einstellung einer Durchflussgeschwindigkeit), ab. Eine Verringerung der Amplitude kann somit beispielsweise mit einer Erhöhung der Zeit bzw. einer Verlangsamung der Durchflussgeschwindigkeit durch eine Durchflusszelle ausgeglichen werden, wie der Fachmann ohne Weiteres erkennen wird.",
+    "output": "With commercially available sonotrodes, the power output is controlled as a fraction of the maximum possible amplitude (maximum deflection). The power output can therefore be controlled by adjusting this parameter. However, since the effect of the process is determined by the total energy input, the necessary adjustment of the amplitude additionally depends on the remaining parameters, i.e., e.g., amplitude and time (directly controlled or indirectly by setting a flow rate). A reduction of the amplitude can thus be compensated, for example, with an increase of the time or a slowing down of the flow rate through a flow cell, as the skilled person will readily recognize."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "With commercially available sonotrodes, the power output is controlled as a fraction of the maximum possible amplitude (maximum deflection). The power output can therefore be controlled by adjusting this parameter. However, since the effect of the process is determined by the total energy input, the necessary adjustment of the amplitude additionally depends on the remaining parameters, i.e., e.g., amplitude and time (directly controlled or indirectly by setting a flow rate). A reduction of the amplitude can thus be compensated, for example, with an increase of the time or a slowing down of the flow rate through a flow cell, as the skilled person will readily recognize.",
+    "output": "Bei handelsüblichen Sonotroden wird die Leistungsabgabe als Bruchteil der maximal möglichen Amplitude (Maximalausschlag) gesteuert. Die Leistungsabgabe kann also durch Anpassung dieses Parameters gesteuert werden. Da die Wirkung des Verfahrens durch den Gesamtenergieeintrag festgelegt wird, hängt die nötige Einstellung der Amplitude jedoch zusätzlich von den verbleibenden Parametern, d.h. z.B. von der Amplitude und der Zeit (direkt gesteuert oder indirekt durch die Einstellung einer Durchflussgeschwindigkeit), ab. Eine Verringerung der Amplitude kann somit beispielsweise mit einer Erhöhung der Zeit bzw. einer Verlangsamung der Durchflussgeschwindigkeit durch eine Durchflusszelle ausgeglichen werden, wie der Fachmann ohne Weiteres erkennen wird."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform erfolgt das Betreiben der Sonotrode mit einer Leistung, welche eine Energie pro Masseneinheit der Lackzusammensetzung zwischen 5 J/g und 100 J/g in die Lackzusammensetzung einbringt.",
+    "output": "According to a further embodiment, the sonotrode is operated with a power that introduces an energy per unit mass of the coating composition between 5 J/g and 100 J/g into the coating composition."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, the sonotrode is operated with a power that introduces an energy per unit mass of the coating composition between 5 J/g and 100 J/g into the coating composition.",
+    "output": "Gemäß einer weiteren Ausführungsform erfolgt das Betreiben der Sonotrode mit einer Leistung, welche eine Energie pro Masseneinheit der Lackzusammensetzung zwischen 5 J/g und 100 J/g in die Lackzusammensetzung einbringt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Damit Cluster von Lackpartikeln und/oder Mizellen, zuverlässig aufgelöst werden können, muss der spezifische Energieeintrag (Energie pro Masseeinheit) hoch genug sein, jedoch nicht so hoch, dass die Lackzusammensetzung dauerhaft beschädigt wird. Der spezifische Energieeintrag sollte sich also in einem gewissen Bereich befinden. Der Energieeintrag kann über die Leistungsabgabe der Sonotrode gesteuert werden, hängt jedoch zusätzlich von den verbleibenden Parametern (z.B. Amplitude, Frequenz, und Zeit.) ab.",
+    "output": "For clusters of coating particles and/or micelles to be reliably dissolved, the specific energy input (energy per unit mass) must be high enough, but not so high that the coating composition is permanently damaged. The specific energy input should therefore be within a certain range. The energy input can be controlled by the power output of the sonotrode, but also depends on the remaining parameters (e.g. amplitude, frequency, and time)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "For clusters of coating particles and/or micelles to be reliably dissolved, the specific energy input (energy per unit mass) must be high enough, but not so high that the coating composition is permanently damaged. The specific energy input should therefore be within a certain range. The energy input can be controlled by the power output of the sonotrode, but also depends on the remaining parameters (e.g. amplitude, frequency, and time).",
+    "output": "Damit Cluster von Lackpartikeln und/oder Mizellen, zuverlässig aufgelöst werden können, muss der spezifische Energieeintrag (Energie pro Masseeinheit) hoch genug sein, jedoch nicht so hoch, dass die Lackzusammensetzung dauerhaft beschädigt wird. Der spezifische Energieeintrag sollte sich also in einem gewissen Bereich befinden. Der Energieeintrag kann über die Leistungsabgabe der Sonotrode gesteuert werden, hängt jedoch zusätzlich von den verbleibenden Parametern (z.B. Amplitude, Frequenz, und Zeit.) ab."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "In einer Ausführungsform der vorliegenden Erfindung wird die Sonotrode mit einer Leistung betrieben, welche einen spezifischen Energieeintrag zwischen 1 J/g und 500 J/g bereitstellt, wobei sich g (Gramm) auf die Masse an Lackzusammensetzung bezieht. Bevorzugt wird die Sonotrode mit einer Leistung betrieben, welche einen spezifischen Energieeintrag zwischen 2 J/g und 300 J/g, bevorzugt zwischen 5 J/g und 100 J/g und am meisten bevorzugt zwischen 10 J/g und 85 J/g bereitstellt. Diese Bereiche haben sich als für alle kommerziell relevanten Lackzusammensetzungen als prinzipiell geeignet herausgestellt.",
+    "output": "In one embodiment of the present invention, the sonotrode is operated at a power that provides a specific energy input between 1 J/g and 500 J/g, where g (grams) refers to the mass of coating composition. Preferably, the sonotrode is operated at a power that provides a specific energy input between 2 J/g and 300 J/g, more preferably between 5 J/g and 100 J/g, and most preferably between 10 J/g and 85 J/g. These ranges have been found to be suitable in principle for all commercially relevant paint compositions."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In one embodiment of the present invention, the sonotrode is operated at a power that provides a specific energy input between 1 J/g and 500 J/g, where g (grams) refers to the mass of coating composition. Preferably, the sonotrode is operated at a power that provides a specific energy input between 2 J/g and 300 J/g, more preferably between 5 J/g and 100 J/g, and most preferably between 10 J/g and 85 J/g. These ranges have been found to be suitable in principle for all commercially relevant paint compositions.",
+    "output": "In einer Ausführungsform der vorliegenden Erfindung wird die Sonotrode mit einer Leistung betrieben, welche einen spezifischen Energieeintrag zwischen 1 J/g und 500 J/g bereitstellt, wobei sich g (Gramm) auf die Masse an Lackzusammensetzung bezieht. Bevorzugt wird die Sonotrode mit einer Leistung betrieben, welche einen spezifischen Energieeintrag zwischen 2 J/g und 300 J/g, bevorzugt zwischen 5 J/g und 100 J/g und am meisten bevorzugt zwischen 10 J/g und 85 J/g bereitstellt. Diese Bereiche haben sich als für alle kommerziell relevanten Lackzusammensetzungen als prinzipiell geeignet herausgestellt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Das erfindungsgemäße Verfahren zeichnet sich durch eine hohe Versatilität aus und kann prinzipiell für Lackzusammensetzungen aller Art verwendet werden, beispielsweise für Ein-Komponentenlacke oder auch für die einzelnen Bestandteile eine Zwei- oder Mehr-Komponentenlacks. Auch die chemische Natur der Lackpolymere ist nicht begrenzt. So kann das erfindungsgemäße Verfahren beispielsweise auf Lacke bzw. Lackbestandteile auf Basis von Polyacrylaten, Polyestern, Polyurethanen, Polyamiden, Polyaminen, Polyimiden, Melaminharzen, etc. angewendet werden. Bevorzugt wird das erfindungsgemäße Verfahren allerdings auf Lacke der obersten Schicht in einem vielschichtigen Lackaufbau (d.h. insbesondere Klarlacke) angewendet, für die sich mithilfe des erfindungsgemäßen Verfahrens besonders gute Reparaturergebnisse gezeigt haben. Es hat sich herausgestellt, dass mit dem erfindungsgemäßen Verfahren besonders gute Ergebnisse für Lackzusammensetzungen auf Basis von Polyester/Melamin oder Acrylat/Polyester/Melamin erzielt werden können.",
+    "output": "The process according to the invention is characterized by high versatility and can in principle be used for coating compositions of all kinds, for example for single-component coatings or also for the individual components of a two- or multi-component coating. The chemical nature of the coating polymers is also not limited. For example, the process according to the invention can be applied to coatings or coating components based on polyacrylates, polyesters, polyurethanes, polyamides, polyamines, polyimides, melamine resins, etc. Preferably, however, the process according to the invention is applied to coatings of the uppermost layer in a multi-layer coating structure (i.e. in particular clear coatings), for which particularly good repair results have been shown with the aid of the process according to the invention. It has been found that the process according to the invention can achieve particularly good results for paint compositions based on polyester/melamine or acrylate/polyester/melamine."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The process according to the invention is characterized by high versatility and can in principle be used for coating compositions of all kinds, for example for single-component coatings or also for the individual components of a two- or multi-component coating. The chemical nature of the coating polymers is also not limited. For example, the process according to the invention can be applied to coatings or coating components based on polyacrylates, polyesters, polyurethanes, polyamides, polyamines, polyimides, melamine resins, etc. Preferably, however, the process according to the invention is applied to coatings of the uppermost layer in a multi-layer coating structure (i.e. in particular clear coatings), for which particularly good repair results have been shown with the aid of the process according to the invention. It has been found that the process according to the invention can achieve particularly good results for paint compositions based on polyester/melamine or acrylate/polyester/melamine.",
+    "output": "Das erfindungsgemäße Verfahren zeichnet sich durch eine hohe Versatilität aus und kann prinzipiell für Lackzusammensetzungen aller Art verwendet werden, beispielsweise für Ein-Komponentenlacke oder auch für die einzelnen Bestandteile eine Zwei- oder Mehr-Komponentenlacks. Auch die chemische Natur der Lackpolymere ist nicht begrenzt. So kann das erfindungsgemäße Verfahren beispielsweise auf Lacke bzw. Lackbestandteile auf Basis von Polyacrylaten, Polyestern, Polyurethanen, Polyamiden, Polyaminen, Polyimiden, Melaminharzen, etc. angewendet werden. Bevorzugt wird das erfindungsgemäße Verfahren allerdings auf Lacke der obersten Schicht in einem vielschichtigen Lackaufbau (d.h. insbesondere Klarlacke) angewendet, für die sich mithilfe des erfindungsgemäßen Verfahrens besonders gute Reparaturergebnisse gezeigt haben. Es hat sich herausgestellt, dass mit dem erfindungsgemäßen Verfahren besonders gute Ergebnisse für Lackzusammensetzungen auf Basis von Polyester/Melamin oder Acrylat/Polyester/Melamin erzielt werden können."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einem weiteren Aspekt wird eine Verwendung von Schallwellen zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung bereitgestellt, beispielsweise in einem erfindungsgemäßen Verfahren wie hierin beschrieben.",
+    "output": "According to a further aspect, there is provided a use of sound waves for repairing a paint composition prone to forming paint defects upon curing, for example in a method according to the invention as described herein."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further aspect, there is provided a use of sound waves for repairing a paint composition prone to forming paint defects upon curing, for example in a method according to the invention as described herein.",
+    "output": "Gemäß einem weiteren Aspekt wird eine Verwendung von Schallwellen zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung bereitgestellt, beispielsweise in einem erfindungsgemäßen Verfahren wie hierin beschrieben."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer Ausführungsform sind die Schallwellen Ultraschallwellen.",
+    "output": "According to one embodiment, the sound waves are ultrasonic waves."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to one embodiment, the sound waves are ultrasonic waves.",
+    "output": "Gemäß einer Ausführungsform sind die Schallwellen Ultraschallwellen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform ist der Lackdefekt ein Kraterdefekt, eine Delle und/oder ein Fischauge, und insbesondere ein Kraterdefekt.",
+    "output": "According to a further embodiment, the paint defect is a crater defect, a dent and/oder a fisheye, and in particular a crater defect."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to a further embodiment, the paint defect is a crater defect, a dent and/or a fisheye, and in particular a crater defect.",
+    "output": "Gemäß einer weiteren Ausführungsform ist der Lackdefekt ein Kraterdefekt, eine Delle und/oder ein Fischauge, und insbesondere ein Kraterdefekt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Entsprechende Lackdefekte sind dem Fachmann bekannt. Diese Aufzählung ist jedoch lediglich beispielhafter Natur und weitere Defekte, die durch eine Clusterbildung von Lackdefekten verursacht werden, sind ebenso denkbar. Beispielsweise geht ein Krater durch die gesamte obere Lackschicht eines mehrschichtigen Lacks, beispielsweise eine Klarlackschicht, bis auf den Untergrund, d.h. eine darunter liegende Lackschicht oder auch bis auf das Substrat. Im Gegensatz dazu dringen Dellen nur in die obere Lackschicht, beispielsweise eine Klarlackschicht, ein. Fischaugen sind hingegen eine Oberflächenstörung, die nicht in die obere Lackschicht, beispielsweise die Klarlackschicht, hineingehen, sondern sich in tiefer liegenden Lackschichten eines mehrschichtigen Lacks ausbilden.",
+    "output": "Corresponding coating defects are known to the skilled person. However, this list is merely exemplary in nature and other defects caused by clustering of paint defects are also conceivable. For example, a crater passes through the entire upper coating layer of a multi-layer coating, for example a clearcoat layer, to the substrate, i.e. an underlying coating layer, or even to the substrate. In contrast, dents penetrate only into the upper coating layer, for example a clearcoat layer. Fish eyes, on the other hand, are a surface defect that do not penetrate into the upper coating layer, for example the clearcoat layer, but form in deeper coating layers of a multi-layer coating."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Corresponding coating defects are known to the skilled person. However, this list is merely exemplary in nature and other defects caused by clustering of paint defects are also conceivable. For example, a crater passes through the entire upper coating layer of a multi-layer coating, for example a clearcoat layer, to the substrate, i.e. an underlying coating layer, or even to the substrate. In contrast, dents penetrate only into the upper coating layer, for example a clearcoat layer. Fish eyes, on the other hand, are a surface defect that do not penetrate into the upper coating layer, for example the clearcoat layer, but form in deeper coating layers of a multi-layer coating.",
+    "output": "Entsprechende Lackdefekte sind dem Fachmann bekannt. Diese Aufzählung ist jedoch lediglich beispielhafter Natur und weitere Defekte, die durch eine Clusterbildung von Lackdefekten verursacht werden, sind ebenso denkbar. Beispielsweise geht ein Krater durch die gesamte obere Lackschicht eines mehrschichtigen Lacks, beispielsweise eine Klarlackschicht, bis auf den Untergrund, d.h. eine darunter liegende Lackschicht oder auch bis auf das Substrat. Im Gegensatz dazu dringen Dellen nur in die obere Lackschicht, beispielsweise eine Klarlackschicht, ein. Fischaugen sind hingegen eine Oberflächenstörung, die nicht in die obere Lackschicht, beispielsweise die Klarlackschicht, hineingehen, sondern sich in tiefer liegenden Lackschichten eines mehrschichtigen Lacks ausbilden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Gemäß einer weiteren Ausführungsform bringen die Schallwellen eine Energie pro Masseneinheit der Lackzusammensetzung zwischen 1 J/g und 500 J/g, bevorzugt zwischen 2 J/g und 300 J/g, noch bevorzugter zwischen 5 J/g und 100 J/g, und am meisten bevorzugt zwischen 10 J/g und 85 J/g in die Lackzusammensetzung ein.",
+    "output": "According to another embodiment, the sound waves introduce into the coating composition an energy per unit mass of the coating composition between 1 J/g and 500 J/g, preferably between 2 J/g and 300 J/g, more preferably between 5 J/g and 100 J/g, and most preferably between 10 J/g and 85 J/g."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "According to another embodiment, the sound waves introduce into the coating composition an energy per unit mass of the coating composition between 1 J/g and 500 J/g, preferably between 2 J/g and 300 J/g, more preferably between 5 J/g and 100 J/g, and most preferably between 10 J/g and 85 J/g.",
+    "output": "Gemäß einer weiteren Ausführungsform bringen die Schallwellen eine Energie pro Masseneinheit der Lackzusammensetzung zwischen 1 J/g und 500 J/g, bevorzugt zwischen 2 J/g und 300 J/g, noch bevorzugter zwischen 5 J/g und 100 J/g, und am meisten bevorzugt zwischen 10 J/g und 85 J/g in die Lackzusammensetzung ein."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Zusammenfassend wird durch die Erfindung folglich ein Verfahren bereitgestellt, welches unter Verwendung von Schallwellen eine zur Bildung von Lackdefekten neigende Lackzusammensetzung reparieren kann, so dass die Lackzusammensetzung weiterverwendet werden kann. Das Verfahren zielt dabei auf die Reparatur von Lackzusammensetzungen ab, die bereits fertig hergestellt sind und, beispielsweise durch lange Lagerung, zur Cluster- und/oder Mizellenbildung neigen. Die Verwendung von Schallwellen führt zu einer nachhaltigen und lang wirksamen Reparatur und kann zudem bei Bedarf beliebig häufig wiederholt werden.",
+    "output": "In summary, the invention thus provides a method which can repair a paint composition tending to form paint defects using sound waves, so that the paint composition can be further used. In this regard, the method is aimed at repairing paint compositions that are already finished and tend to form clusters and/or micelles, for example due to long storage. The use of sound waves leads to a sustainable and long-lasting repair and can also be repeated as often as required."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In summary, the invention thus provides a method which can repair a paint composition tending to form paint defects using sound waves, so that the paint composition can be further used. In this regard, the method is aimed at repairing paint compositions that are already finished and tend to form clusters and/or micelles, for example due to long storage. The use of sound waves leads to a sustainable and long-lasting repair and can also be repeated as often as required.",
+    "output": "Zusammenfassend wird durch die Erfindung folglich ein Verfahren bereitgestellt, welches unter Verwendung von Schallwellen eine zur Bildung von Lackdefekten neigende Lackzusammensetzung reparieren kann, so dass die Lackzusammensetzung weiterverwendet werden kann. Das Verfahren zielt dabei auf die Reparatur von Lackzusammensetzungen ab, die bereits fertig hergestellt sind und, beispielsweise durch lange Lagerung, zur Cluster- und/oder Mizellenbildung neigen. Die Verwendung von Schallwellen führt zu einer nachhaltigen und lang wirksamen Reparatur und kann zudem bei Bedarf beliebig häufig wiederholt werden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "KURZBESCHREIBUNG DER FIGUREN\nNachfolgend wird anhand der beigefügten Zeichnungen näher auf Ausführungsbeispiele eingegangen. Die Darstellungen sind schematisch und nicht maßstabsgetreu. Gleiche Bezugszeichen beziehen sich auf gleiche oder ähnliche Elemente. Es zeigen:",
+    "output": "BRIEF DESCRIPTION OF THE FIGURES\nIn the following, the attached drawings are used to illustrate examples in more detail. The illustrations are schematic and not to scale. Identical reference signs refer to identical or similar elements. They show:"
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "BRIEF DESCRIPTION OF THE FIGURES\nIn the following, the attached drawings are used to illustrate examples in more detail. The illustrations are schematic and not to scale. Identical reference signs refer to identical or similar elements. They show:",
+    "output": "KURZBESCHREIBUNG DER FIGUREN\nNachfolgend wird anhand der beigefügten Zeichnungen näher auf Ausführungsbeispiele eingegangen. Die Darstellungen sind schematisch und nicht maßstabsgetreu. Gleiche Bezugszeichen beziehen sich auf gleiche oder ähnliche Elemente. Es zeigen:"
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "**Fig. 1** \tEine schematische Darstellung eines Systems zur Durchführung des offenbarten Verfahrens mit einer Durchflusszelle.",
+    "output": "**Fig. 1A** \tschematic diagram of a system for carrying out the disclosed method using a flow cell."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "**Fig. 1A** \tschematic diagram of a system for carrying out the disclosed method using a flow cell.",
+    "output": "**Fig. 1** \tEine schematische Darstellung eines Systems zur Durchführung des offenbarten Verfahrens mit einer Durchflusszelle."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "**Fig. 2** Ein Flussdiagram eines Verfahrens zur Reparatur einer Lackzusammensetzung, die bei Aushärtung zur Bildung von Lackdefekten neigt.",
+    "output": "**Fig. 2** A flow chart of a process for repairing a paint composition that tends to form paint defects upon curing."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "**Fig. 2** A flow chart of a process for repairing a paint composition that tends to form paint defects upon curing.",
+    "output": "**Fig. 2** Ein Flussdiagram eines Verfahrens zur Reparatur einer Lackzusammensetzung, die bei Aushärtung zur Bildung von Lackdefekten neigt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "DETAILLIERTE BESCHREIBUNG VON AUSFÜHRUNGSFORMEN\nFig. 1 zeigt eine schematische Darstellung eines System 100 zur Durchführung eines Verfahrens 200 zur Reparatur einer bei Aushärtung zu Lackdefekten neigenden Lackzusammensetzung 180. Das System 100 umfasst eine Durchflusszelle 110, eine Pumpe 120, ein Temperiergerät 130, eine Sonotrode 140 und eine Steuerung 150.",
+    "output": "DETAILED DESCRIPTION OF EMBODIMENTS\nFig. 1 shows a schematic diagram of a system 100 for performing a process 200 for repairing a paint composition 180 that is prone to paint defects upon curing. The system 100 includes a flow cell 110, a pump 120, a temperature control unit 130, a sonotrode 140, and a controller 150."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "DETAILED DESCRIPTION OF EMBODIMENTS\nFig. 1 shows a schematic diagram of a system 100 for performing a process 200 for repairing a paint composition 180 that is prone to paint defects upon curing. The system 100 includes a flow cell 110, a pump 120, a temperature control unit 130, a sonotrode 140, and a controller 150.",
+    "output": "DETAILLIERTE BESCHREIBUNG VON AUSFÜHRUNGSFORMEN\nFig. 1 zeigt eine schematische Darstellung eines System 100 zur Durchführung eines Verfahrens 200 zur Reparatur einer bei Aushärtung zu Lackdefekten neigenden Lackzusammensetzung 180. Das System 100 umfasst eine Durchflusszelle 110, eine Pumpe 120, ein Temperiergerät 130, eine Sonotrode 140 und eine Steuerung 150."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Durchflusszelle 110 umfasst eine Kavität 111, eine erste Öffnung 112, eine zweite Öffnung 113 und eine Einsetzöffnung 114. Die Sonotrode 140 ist in die Einsetzöffnung 114 eingesetzt, so dass ein Schallwellen emittierender Abschnitt der Sonotrode 140 innerhalb der Kavität 111 zwischen der ersten Öffnung 112 und der zweiten Öffnung 113 angeordnet ist.",
+    "output": "The flow cell 110 includes a cavity 111, a first opening 112, a second opening 113, and an insertion opening 114. The sonotrode 140 is inserted into the insertion opening 114 such that a sound wave emitting portion of the sonotrode 140 is disposed within the cavity 111 between the first opening 112 and the second opening 113."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The flow cell 110 includes a cavity 111, a first opening 112, a second opening 113, and an insertion opening 114. The sonotrode 140 is inserted into the insertion opening 114 such that a sound wave emitting portion of the sonotrode 140 is disposed within the cavity 111 between the first opening 112 and the second opening 113.",
+    "output": "Die Durchflusszelle 110 umfasst eine Kavität 111, eine erste Öffnung 112, eine zweite Öffnung 113 und eine Einsetzöffnung 114. Die Sonotrode 140 ist in die Einsetzöffnung 114 eingesetzt, so dass ein Schallwellen emittierender Abschnitt der Sonotrode 140 innerhalb der Kavität 111 zwischen der ersten Öffnung 112 und der zweiten Öffnung 113 angeordnet ist."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Pumpe 120 verbindet ein erstes Lackgefäß 160 mit der ersten Öffnung 112 über einen Satz Schläuche 190 und ist konfiguriert, eine Lackzusammensetzung 180 aus dem ersten Lackgefäß 160 in die erste Öffnung 112 und durch die Kavität 111 zu pumpen. Die Lackzusammensetzung 180 tritt also durch die erste Öffnung 112 in die Kavität 111 der Durchflusszelle 110 ein und durchfließt die Durchflusszelle 110, so dass die Lackzusammensetzung 180 beim Durchfließen der Kavität 111 mit der Sonotrode 140 in Kontakt kommt. An der zweiten Öffnung 113 tritt die Lackzusammensetzung 180 wieder aus der Durchflusszelle 110 aus und wird in der dargestellten Ausführungsform über einen Schlauch 190 in ein zweites Lackgefäß 170 geleitet. Die Durchflussrichtung ist in Fig. 1 mit Pfeilen angedeutet.",
+    "output": "The pump 120 connects a first varnish vessel 160 to the first opening 112 via a set of tubing 190, and is configured to pump a varnish composition 180 from the first varnish vessel 160 into the first opening 112 and through the cavity 111. Thus, the varnish composition 180 enters the cavity 111 of the flow cell 110 through the first opening 112 and flows through the flow cell 110 such that the varnish composition 180 contacts the horn 140 as it flows through the cavity 111. At the second opening 113, the varnish composition 180 exits the flow cell 110 again and, in the illustrated embodiment, is directed via a hose 190 into a second varnish vessel 170. The direction of flow is indicated by arrows in Fig. 1."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The pump 120 connects a first varnish vessel 160 to the first opening 112 via a set of tubing 190, and is configured to pump a varnish composition 180 from the first varnish vessel 160 into the first opening 112 and through the cavity 111. Thus, the varnish composition 180 enters the cavity 111 of the flow cell 110 through the first opening 112 and flows through the flow cell 110 such that the varnish composition 180 contacts the horn 140 as it flows through the cavity 111. At the second opening 113, the varnish composition 180 exits the flow cell 110 again and, in the illustrated embodiment, is directed via a hose 190 into a second varnish vessel 170. The direction of flow is indicated by arrows in Fig. 1.",
+    "output": "Die Pumpe 120 verbindet ein erstes Lackgefäß 160 mit der ersten Öffnung 112 über einen Satz Schläuche 190 und ist konfiguriert, eine Lackzusammensetzung 180 aus dem ersten Lackgefäß 160 in die erste Öffnung 112 und durch die Kavität 111 zu pumpen. Die Lackzusammensetzung 180 tritt also durch die erste Öffnung 112 in die Kavität 111 der Durchflusszelle 110 ein und durchfließt die Durchflusszelle 110, so dass die Lackzusammensetzung 180 beim Durchfließen der Kavität 111 mit der Sonotrode 140 in Kontakt kommt. An der zweiten Öffnung 113 tritt die Lackzusammensetzung 180 wieder aus der Durchflusszelle 110 aus und wird in der dargestellten Ausführungsform über einen Schlauch 190 in ein zweites Lackgefäß 170 geleitet. Die Durchflussrichtung ist in Fig. 1 mit Pfeilen angedeutet."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Das Temperiergerät 130 ist über einen Satz Schläuche 190 mit einer Temperierkavität 115 in der Wand der Durchflusszelle 110 verbunden und konfiguriert, ein temperiertes Fluid, wie beispielsweise Wasser, durch die Wand der Durchflusszelle 110 zu pumpen, um so die Durchflusszelle 110, und damit die Lackzusammensetzung 180 beim Durchfließen der Durchflusszelle 110, auf einer gewünschten Temperatur zu halten.",
+    "output": "The temperature control device 130 is connected to a temperature control cavity 115 in the wall of the flow cell 110 via a set of tubing 190 and is configured to pump a temperature controlled fluid, such as water, through the wall of the flow cell 110 to maintain the flow cell 110, and thus the coating composition 180, at a desired temperature as it flows through the flow cell 110."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The temperature control device 130 is connected to a temperature control cavity 115 in the wall of the flow cell 110 via a set of tubing 190 and is configured to pump a temperature controlled fluid, such as water, through the wall of the flow cell 110 to maintain the flow cell 110, and thus the coating composition 180, at a desired temperature as it flows through the flow cell 110.",
+    "output": "Das Temperiergerät 130 ist über einen Satz Schläuche 190 mit einer Temperierkavität 115 in der Wand der Durchflusszelle 110 verbunden und konfiguriert, ein temperiertes Fluid, wie beispielsweise Wasser, durch die Wand der Durchflusszelle 110 zu pumpen, um so die Durchflusszelle 110, und damit die Lackzusammensetzung 180 beim Durchfließen der Durchflusszelle 110, auf einer gewünschten Temperatur zu halten."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Steuerung 150 ist mit der Sonotrode 140, der Pumpe 120 und dem Temperiergerät 130 in elektronischer Kommunikation und steuert den Betrieb dieser Komponenten mit den gewünschten Parametern (Durchflussgeschwindigkeit, Temperatur sowie Leistung, Amplitude, Frequenz, etc. der Sonotrode 140) gemäß den hierin beschriebenen Prinzipien. Bei der Steuerung 150 kann es sich um jede geeignete Art von Steuervorrichtung, wie beispielsweise um einen Standard-Computer, handeln.",
+    "output": "The controller 150 is in electronic communication with the sonotrode 140, the pump 120, and the temperature control unit 130 and controls the operation of these components with the desired parameters (flow rate, temperature, and power, amplitude, frequency, etc. of the sonotrode 140) according to the principles described herein. The controller 150 may be any suitable type of control device, such as a standard computer."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The controller 150 is in electronic communication with the sonotrode 140, the pump 120, and the temperature control unit 130 and controls the operation of these components with the desired parameters (flow rate, temperature, and power, amplitude, frequency, etc. of the sonotrode 140) according to the principles described herein. The controller 150 may be any suitable type of control device, such as a standard computer.",
+    "output": "Die Steuerung 150 ist mit der Sonotrode 140, der Pumpe 120 und dem Temperiergerät 130 in elektronischer Kommunikation und steuert den Betrieb dieser Komponenten mit den gewünschten Parametern (Durchflussgeschwindigkeit, Temperatur sowie Leistung, Amplitude, Frequenz, etc. der Sonotrode 140) gemäß den hierin beschriebenen Prinzipien. Bei der Steuerung 150 kann es sich um jede geeignete Art von Steuervorrichtung, wie beispielsweise um einen Standard-Computer, handeln."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Fig. 2 zeigt ein Flussdiagram eines Verfahrens 200 zur Reparatur einer bei Aushärtung zu Lackdefekten neigenden Lackzusammensetzung 180.\nDas Verfahren beginnt bei Schritt 201 mit dem Bereitstellen eines Gefäßes (z.B. der Durchflusszelle 110 in Fig. 1) und einer Sonotrode 140.\nIn Schritt 202 wird die Sonotrode 140 in das Gefäß, beispielsweise in die Einsetzöffnung 114 der Durchflusszelle 110, eingesetzt. Die Schritte 201 und 202 können auch gemeinsam erfolgen, so dass in Schritt 201 ein Gefäß mit integrierter Sonotrode 140 bereitgestellt wird.",
+    "output": "Fig. 2 shows a flow diagram of a process 200 for repairing a paint composition 180 that is prone to paint defects upon curing.\nThe method begins at step 201 by providing a vessel (e.g., the flow cell 110 in Fig. 1) and a sonotrode 140.\nIn step 202, the sonotrode 140 is inserted into the vessel, for example into the insertion opening 114 of the flow cell 110. Steps 201 and 202 can also be performed together, so that a vessel with integrated sonotrode 140 is provided in step 201."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Fig. 2 shows a flow diagram of a process 200 for repairing a paint composition 180 that is prone to paint defects upon curing.\nThe method begins at step 201 by providing a vessel (e.g., the flow cell 110 in Fig. 1) and a sonotrode 140.\nIn step 202, the sonotrode 140 is inserted into the vessel, for example into the insertion opening 114 of the flow cell 110. Steps 201 and 202 can also be performed together, so that a vessel with integrated sonotrode 140 is provided in step 201.",
+    "output": "Fig. 2 zeigt ein Flussdiagram eines Verfahrens 200 zur Reparatur einer bei Aushärtung zu Lackdefekten neigenden Lackzusammensetzung 180.\nDas Verfahren beginnt bei Schritt 201 mit dem Bereitstellen eines Gefäßes (z.B. der Durchflusszelle 110 in Fig. 1) und einer Sonotrode 140.\nIn Schritt 202 wird die Sonotrode 140 in das Gefäß, beispielsweise in die Einsetzöffnung 114 der Durchflusszelle 110, eingesetzt. Die Schritte 201 und 202 können auch gemeinsam erfolgen, so dass in Schritt 201 ein Gefäß mit integrierter Sonotrode 140 bereitgestellt wird."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "In Schritt 203 wird eine Lackzusammensetzung 180, welche bei Aushärtung zur Bildung von Lackdefekten neigt, in das Gefäß (z.B. die Durchflusszelle 110 aus Fig. 1) eingebracht. Dies kann beispielsweise durch Pumpen der Lackzusammensetzung 180 durch Steuern der Pumpe 120 aus Fig. 1 mit der Steuerung 150 erfolgen, so dass die Pumpe die Lackzusammensetzung 180 durch die Durchflusszelle 110 pumpt. In diesem Fall wird der nachfolgend beschriebene Schritt 204 vor Schritt 203 ausgeführt, d.h. die Sonotrode wird zunächst aktiviert.",
+    "output": "In step 203, a varnish composition 180 that tends to form varnish defects upon curing is introduced into the vessel (e.g., the flow cell 110 of Fig. 1). This can be done, for example, by pumping the varnish composition 180 by controlling the pump 120 of Fig. 1 with the controller 150 so that the pump pumps the varnish composition 180 through the flow cell 110. In this case, step 204 described below is performed before step 203, i.e., the horn is activated first."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In step 203, a varnish composition 180 that tends to form varnish defects upon curing is introduced into the vessel (e.g., the flow cell 110 of Fig. 1). This can be done, for example, by pumping the varnish composition 180 by controlling the pump 120 of Fig. 1 with the controller 150 so that the pump pumps the varnish composition 180 through the flow cell 110. In this case, step 204 described below is performed before step 203, i.e., the horn is activated first.",
+    "output": "In Schritt 203 wird eine Lackzusammensetzung 180, welche bei Aushärtung zur Bildung von Lackdefekten neigt, in das Gefäß (z.B. die Durchflusszelle 110 aus Fig. 1) eingebracht. Dies kann beispielsweise durch Pumpen der Lackzusammensetzung 180 durch Steuern der Pumpe 120 aus Fig. 1 mit der Steuerung 150 erfolgen, so dass die Pumpe die Lackzusammensetzung 180 durch die Durchflusszelle 110 pumpt. In diesem Fall wird der nachfolgend beschriebene Schritt 204 vor Schritt 203 ausgeführt, d.h. die Sonotrode wird zunächst aktiviert."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "In Schritt 204 wir die Sonotrode 140 so betrieben, dass diese für eine vorbestimmte Zeitdauer pro Masseeinheit der Lackzusammensetzung 180 Schallwellen in die Lackzusammensetzung 180 einbringt. Die eingebrachten Schallwellen regen die Partikel der Lackzusammensetzung 180 dabei zum Schwingen an und führen so dazu, dass gebildete Cluster von Lackpartikeln und/oder Mizellen sich auflösen und die Lackzusammensetzung 180 wieder homogenisiert wird. Die in dieser Art bearbeitete Lackzusammensetzung 180 neigt beim Aushärten nicht mehr zur Bildung von Lackdefekten wie Kratern, Dellen und/oder Fischaugen. Falls das Gefäß eine Durchflusszelle 110 ist, wird die vorbestimmte Zeitdauer, in welcher die Schallwellen auf die Lackzusammensetzung 180 einwirken sollen, durch Steuern der Durchflussgeschwindigkeit, d.h. durch Steuern der Leistung der Pumpe 120 durch die Steuerung 150, erreicht. Eine niedrigere Durchflussgeschwindigkeit bedeutet dabei eine längere Verweildauer der entsprechenden Masseeinheiten der Lackzusammensetzung 180 in der Kavität 111 der Durchflusszelle 110 und damit eine längere Zeitdauer. Die eingebrachte Energie pro Masseeinheit der Lackzusammensetzung 180 kann durch Justieren der Parameter (Zeit bzw. Durchflussgeschwindigkeit (je nach Ausführung), Leistung der Sonotrode 140, Frequenz der Sonotrode 140, etc.) angepasst werden.",
+    "output": "In step 204, the sonotrode 140 is operated to introduce sound waves into the coating composition 180 for a predetermined period of time per unit mass of the coating composition 180. The introduced sound waves thereby excite the particles of the varnish composition 180 to vibrate and thus cause formed clusters of varnish particles and/or micelles to dissolve and the varnish composition 180 to be homogenized again. The varnish composition 180 processed in this manner no longer tends to form varnish defects such as craters, dents and/or fish eyes during curing. If the vessel is a flow cell 110, the predetermined period of time during which the sound waves are to act on the paint composition 180 is achieved by controlling the flow rate, i.e., by controlling the power of the pump 120 by the controller 150. In this regard, a lower flow rate means a longer residence time of the corresponding mass units of the paint composition 180 in the cavity 111 of the flow cell 110, and thus a longer time duration. The energy introduced per unit mass of the varnish composition 180 can be adjusted by adjusting the parameters (time or flow rate (depending on the embodiment), power of the sonotrode 140, frequency of the sonotrode 140, etc.)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "In step 204, the sonotrode 140 is operated to introduce sound waves into the coating composition 180 for a predetermined period of time per unit mass of the coating composition 180. The introduced sound waves thereby excite the particles of the varnish composition 180 to vibrate and thus cause formed clusters of varnish particles and/or micelles to dissolve and the varnish composition 180 to be homogenized again. The varnish composition 180 processed in this manner no longer tends to form varnish defects such as craters, dents and/or fish eyes during curing. If the vessel is a flow cell 110, the predetermined period of time during which the sound waves are to act on the paint composition 180 is achieved by controlling the flow rate, i.e., by controlling the power of the pump 120 by the controller 150. In this regard, a lower flow rate means a longer residence time of the corresponding mass units of the paint composition 180 in the cavity 111 of the flow cell 110, and thus a longer time duration. The energy introduced per unit mass of the varnish composition 180 can be adjusted by adjusting the parameters (time or flow rate (depending on the embodiment), power of the sonotrode 140, frequency of the sonotrode 140, etc.).",
+    "output": "In Schritt 204 wir die Sonotrode 140 so betrieben, dass diese für eine vorbestimmte Zeitdauer pro Masseeinheit der Lackzusammensetzung 180 Schallwellen in die Lackzusammensetzung 180 einbringt. Die eingebrachten Schallwellen regen die Partikel der Lackzusammensetzung 180 dabei zum Schwingen an und führen so dazu, dass gebildete Cluster von Lackpartikeln und/oder Mizellen sich auflösen und die Lackzusammensetzung 180 wieder homogenisiert wird. Die in dieser Art bearbeitete Lackzusammensetzung 180 neigt beim Aushärten nicht mehr zur Bildung von Lackdefekten wie Kratern, Dellen und/oder Fischaugen. Falls das Gefäß eine Durchflusszelle 110 ist, wird die vorbestimmte Zeitdauer, in welcher die Schallwellen auf die Lackzusammensetzung 180 einwirken sollen, durch Steuern der Durchflussgeschwindigkeit, d.h. durch Steuern der Leistung der Pumpe 120 durch die Steuerung 150, erreicht. Eine niedrigere Durchflussgeschwindigkeit bedeutet dabei eine längere Verweildauer der entsprechenden Masseeinheiten der Lackzusammensetzung 180 in der Kavität 111 der Durchflusszelle 110 und damit eine längere Zeitdauer. Die eingebrachte Energie pro Masseeinheit der Lackzusammensetzung 180 kann durch Justieren der Parameter (Zeit bzw. Durchflussgeschwindigkeit (je nach Ausführung), Leistung der Sonotrode 140, Frequenz der Sonotrode 140, etc.) angepasst werden."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Es sollte beachtet werden, dass die oben genannten Schritte nicht zwangsläufig exakt in der dargestellten Reihenfolge durchgeführt werden müssen. Vielmehr können die Verfahrensschritte in jeder technisch sinnvollen Weise durchgeführt werden. Zudem ist zu beachten, dass weitere zusätzliche Schritte durchgeführt werden können. Beispielsweise kann in Schritt 203 gleichzeitig das Temperiergerät 130 so gesteuert werden, um die Lackzusammensetzung 180 auf einer gewünschten Temperatur zu halten, sofern die Anordnung aus Fig. 1 verwendet wird.",
+    "output": "It should be noted that the above steps do not necessarily have to be carried out exactly in the sequence shown. Rather, the process steps can be carried out in any technically reasonable manner. Moreover, it should be noted that further additional steps can be carried out. For example, in step 203, the temperature control unit 130 can be controlled simultaneously so as to maintain the coating composition 180 at a desired temperature, provided that the arrangement of Fig. 1 is used."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "It should be noted that the above steps do not necessarily have to be carried out exactly in the sequence shown. Rather, the process steps can be carried out in any technically reasonable manner. Moreover, it should be noted that further additional steps can be carried out. For example, in step 203, the temperature control unit 130 can be controlled simultaneously so as to maintain the coating composition 180 at a desired temperature, provided that the arrangement of Fig. 1 is used.",
+    "output": "Es sollte beachtet werden, dass die oben genannten Schritte nicht zwangsläufig exakt in der dargestellten Reihenfolge durchgeführt werden müssen. Vielmehr können die Verfahrensschritte in jeder technisch sinnvollen Weise durchgeführt werden. Zudem ist zu beachten, dass weitere zusätzliche Schritte durchgeführt werden können. Beispielsweise kann in Schritt 203 gleichzeitig das Temperiergerät 130 so gesteuert werden, um die Lackzusammensetzung 180 auf einer gewünschten Temperatur zu halten, sofern die Anordnung aus Fig. 1 verwendet wird."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Experimentell erwiesen sich die folgenden Parameterwerte als besonders wirkungsvoll zur Reparatur der Lackzusammensetzung 180, ohne die Lackzusammensetzung 180 zu beschädigen:\n| **Leistung der Sonotrode P [W]** | **Durchflussgeschwindigkeit F [g/s]** | **Energie pro Masseeinheit E/m = P/F [J/g]** | **Zeit pro Masseeinheit [s/g]** |\n| ------ | ------ | ------ | ------ |\n| 40 | 1,2 | 33,33 | 0,83 |\n| 45 | 3,5 | 12,86 | 0,29 |\n| 50 | 4,8 | 10,42 | 0,21 |\n| 67 | 1,2 | 55,83 | 0,83 |\n| 100 | 1,2 | 83,33 | 0,83 |\n| 74 | 3,5 | 21,14 | 0,29 |\n| 81 | 4,8 | 16,88 | 0,21 |",
+    "output": "Experimentally, the following parameter values were found to be particularly effective in repairing the paint composition 180 without damaging the paint composition 180:\n| **Power of the horn P [W]** | **Flow rate F [g/s]** | **Energy per unit mass E/m = P/F [J/g]** | **Time per unit mass [s/g]** |\n| ------ | ------ | ------ | ------ |\n| 40 | 1,2 | 33,33 | 0,83 |\n| 45 | 3,5 | 12,86 | 0,29 |\n| 50 | 4,8 | 10,42 | 0,21 |\n| 67 | 1,2 | 55,83 | 0,83 |\n| 100 | 1,2 | 83,33 | 0,83 |\n| 74 | 3,5 | 21,14 | 0,29 |\n| 81 | 4,8 | 16,88 | 0,21 |"
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Experimentally, the following parameter values were found to be particularly effective in repairing the paint composition 180 without damaging the paint composition 180:\n| **Power of the horn P [W]** | **Flow rate F [g/s]** | **Energy per unit mass E/m = P/F [J/g]** | **Time per unit mass [s/g]** |\n| ------ | ------ | ------ | ------ |\n| 40 | 1,2 | 33,33 | 0,83 |\n| 45 | 3,5 | 12,86 | 0,29 |\n| 50 | 4,8 | 10,42 | 0,21 |\n| 67 | 1,2 | 55,83 | 0,83 |\n| 100 | 1,2 | 83,33 | 0,83 |\n| 74 | 3,5 | 21,14 | 0,29 |\n| 81 | 4,8 | 16,88 | 0,21 |",
+    "output": "Experimentell erwiesen sich die folgenden Parameterwerte als besonders wirkungsvoll zur Reparatur der Lackzusammensetzung 180, ohne die Lackzusammensetzung 180 zu beschädigen:\n| **Leistung der Sonotrode P [W]** | **Durchflussgeschwindigkeit F [g/s]** | **Energie pro Masseeinheit E/m = P/F [J/g]** | **Zeit pro Masseeinheit [s/g]** |\n| ------ | ------ | ------ | ------ |\n| 40 | 1,2 | 33,33 | 0,83 |\n| 45 | 3,5 | 12,86 | 0,29 |\n| 50 | 4,8 | 10,42 | 0,21 |\n| 67 | 1,2 | 55,83 | 0,83 |\n| 100 | 1,2 | 83,33 | 0,83 |\n| 74 | 3,5 | 21,14 | 0,29 |\n| 81 | 4,8 | 16,88 | 0,21 |"
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Die Versuche wurden mit einem wie mit Bezug auf Fig. 1 beschriebenen System mit einer Durchflusszelle 110 durchgeführt. Die Werte in der Spalte „Zeit pro Masseeinheit“ entsprechen den errechneten Werten für die effektive Zeit, für welche die Schallwellen auf die jeweiligen Masseeinheiten eingewirkt haben. Diese entspricht dem Kehrwert der Durchflussgeschwindigkeit. In den Versuchen wurde ein Standardlack auf der Basis von Poyester/Melamin aus der Lumeera Klarlacklinie, erhältlich von Axalta Coating Systems, Wuppertal, Deutschland, verwendet. Die Versuche wurden bei Raumtemperatur (22°C) durchgeführt.",
+    "output": "The tests were carried out with a system as described with reference to Fig. 1 with a flow cell 110. The values in the column \"Time per unit mass\" correspond to the calculated values for the effective time for which the sound waves acted on the respective units of mass. This corresponds to the reciprocal of the flow velocity. A standard poyester/melamine-based coating from the Lumeera clearcoat line, available from Axalta Coating Systems, Wuppertal, Germany, was used in the tests. The tests were carried out at room temperature (22°C)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "The tests were carried out with a system as described with reference to Fig. 1 with a flow cell 110. The values in the column \"Time per unit mass\" correspond to the calculated values for the effective time for which the sound waves acted on the respective units of mass. This corresponds to the reciprocal of the flow velocity. A standard poyester/melamine-based coating from the Lumeera clearcoat line, available from Axalta Coating Systems, Wuppertal, Germany, was used in the tests. The tests were carried out at room temperature (22°C).",
+    "output": "Die Versuche wurden mit einem wie mit Bezug auf Fig. 1 beschriebenen System mit einer Durchflusszelle 110 durchgeführt. Die Werte in der Spalte „Zeit pro Masseeinheit“ entsprechen den errechneten Werten für die effektive Zeit, für welche die Schallwellen auf die jeweiligen Masseeinheiten eingewirkt haben. Diese entspricht dem Kehrwert der Durchflussgeschwindigkeit. In den Versuchen wurde ein Standardlack auf der Basis von Poyester/Melamin aus der Lumeera Klarlacklinie, erhältlich von Axalta Coating Systems, Wuppertal, Deutschland, verwendet. Die Versuche wurden bei Raumtemperatur (22°C) durchgeführt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "Ergänzend ist darauf hinzuweisen, dass „umfassend“ oder „aufweisend“ keine anderen Elemente oder Schritte ausschließt und „eine“ oder „ein“ keine Vielzahl ausschließt. Ferner sei darauf hingewiesen, dass Merkmale oder Schritte, die mit Verweis auf eines der obigen Ausführungsbeispiele beschrieben worden sind, auch in Kombination mit anderen Merkmalen oder Schritten anderer oben beschriebener Ausführungsbeispiele verwendet werden können. Bezugszeichen in den Ansprüchen sind nicht als Einschränkung anzusehen.",
+    "output": "Supplementally, it should be noted that \"comprising\" or \"comprising\" does not exclude other elements or steps, and \"one\" or \"a\" does not exclude a plurality. It should further be noted that features or steps that have been described with reference to any of the above embodiments may also be used in combination with other features or steps of other embodiments described above. Reference signs in the claims are not to be regarded as a limitation."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "Supplementally, it should be noted that \"comprising\" or \"comprising\" does not exclude other elements or steps, and \"one\" or \"a\" does not exclude a plurality. It should further be noted that features or steps that have been described with reference to any of the above embodiments may also be used in combination with other features or steps of other embodiments described above. Reference signs in the claims are not to be regarded as a limitation.",
+    "output": "Ergänzend ist darauf hinzuweisen, dass „umfassend“ oder „aufweisend“ keine anderen Elemente oder Schritte ausschließt und „eine“ oder „ein“ keine Vielzahl ausschließt. Ferner sei darauf hingewiesen, dass Merkmale oder Schritte, die mit Verweis auf eines der obigen Ausführungsbeispiele beschrieben worden sind, auch in Kombination mit anderen Merkmalen oder Schritten anderer oben beschriebener Ausführungsbeispiele verwendet werden können. Bezugszeichen in den Ansprüchen sind nicht als Einschränkung anzusehen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "BEZUGSZEICHENLISTE\n100 System\n110 Durchflusszelle, Gefäß\n111 Kavität\n112 erste Öffnung\n113 zweite Öffnung\n114 Einsetzöffnung\n115 Temperierkavität\n120 Pumpe\n130 Temperiergerät\n140 Sonotrode\n150 Steuerung\n160 erstes Lackgefäß\n170 zweites Lackgefäß\n180 Lackzusammensetzung\n190 Schläuche\n200 Verfahren\n201 Bereitstellen von Komponenten\n202 Einsetzen der Sonotrode\n203 Einbringen der Lackzusammensetzung\n204 Betreiben der Sonotrode",
+    "output": "REFERENCE LIST\n100 System\n110 Flow cell, vessel\n111 Cavity\n112 first opening\n113 second opening\n114 Insertion opening\n115 Tempering cavity\n120 Pump\n130 Temperature control unit\n140 Sonotrode\n150 Control\n160 first lacquer vessel\n170 second lacquer vessel\n180 Paint composition\n190 Hoses\n200 Procedure\n201 Provide components\n202 Inserting the sonotrode\n203 Introducing the coating composition\n204 Operating the horn"
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "REFERENCE LIST\n100 System\n110 Flow cell, vessel\n111 Cavity\n112 first opening\n113 second opening\n114 Insertion opening\n115 Tempering cavity\n120 Pump\n130 Temperature control unit\n140 Sonotrode\n150 Control\n160 first lacquer vessel\n170 second lacquer vessel\n180 Paint composition\n190 Hoses\n200 Procedure\n201 Provide components\n202 Inserting the sonotrode\n203 Introducing the coating composition\n204 Operating the horn",
+    "output": "BEZUGSZEICHENLISTE\n100 System\n110 Durchflusszelle, Gefäß\n111 Kavität\n112 erste Öffnung\n113 zweite Öffnung\n114 Einsetzöffnung\n115 Temperierkavität\n120 Pumpe\n130 Temperiergerät\n140 Sonotrode\n150 Steuerung\n160 erstes Lackgefäß\n170 zweites Lackgefäß\n180 Lackzusammensetzung\n190 Schläuche\n200 Verfahren\n201 Bereitstellen von Komponenten\n202 Einsetzen der Sonotrode\n203 Einbringen der Lackzusammensetzung\n204 Betreiben der Sonotrode"
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "PATENTANSPRÜCHE\n1. Verfahren (200) zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung (180), umfassend die Schritte:\n- Bereitstellen (201) einer Sonotrode (140) und eines Gefäßes (110);\n- Einsetzen (202) der Sonotrode (140) in das Gefäß (110);\n- Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110); und\n- Betreiben (204) der Sonotrode (140), so dass die Sonotrode (140) für eine vorbestimmte Zeitdauer pro Masseneinheit der Lackzusammensetzung (180) Schallwellen in die Lackzusammensetzung (180) einbringt;\nwobei die Schallwellen auf die Lackzusammensetzung (180) einwirken und vorhandene Cluster in der Lackzusammensetzung (180) auflösen.",
+    "output": "PATENT CLAIMS\n1. A method (200) of repairing a paint composition (180) that tends to form paint defects upon curing, comprising the steps of:\n- Providing (201) a sonotrode (140) and a vessel (110);\n- Insertion (202) of the sonotrode (140) into the vessel (110);\n- introducing (203) the coating composition (180) into the vessel (110); and\n- Operating (204) the sonotrode (140) so that the sonotrode (140) introduces sound waves into the paint composition (180) for a predetermined period of time per unit mass of the paint composition (180);\nwherein the sound waves act on the paint composition (180) and dissolve existing clusters in the paint composition (180)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "PATENT CLAIMS\n1. A method (200) of repairing a paint composition (180) that tends to form paint defects upon curing, comprising the steps of:\n- Providing (201) a sonotrode (140) and a vessel (110);\n- Insertion (202) of the sonotrode (140) into the vessel (110);\n- introducing (203) the coating composition (180) into the vessel (110); and\n- Operating (204) the sonotrode (140) so that the sonotrode (140) introduces sound waves into the paint composition (180) for a predetermined period of time per unit mass of the paint composition (180);\nwherein the sound waves act on the paint composition (180) and dissolve existing clusters in the paint composition (180).",
+    "output": "PATENTANSPRÜCHE\n1. Verfahren (200) zur Reparatur einer bei Aushärtung zur Bildung von Lackdefekten neigenden Lackzusammensetzung (180), umfassend die Schritte:\n- Bereitstellen (201) einer Sonotrode (140) und eines Gefäßes (110);\n- Einsetzen (202) der Sonotrode (140) in das Gefäß (110);\n- Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110); und\n- Betreiben (204) der Sonotrode (140), so dass die Sonotrode (140) für eine vorbestimmte Zeitdauer pro Masseneinheit der Lackzusammensetzung (180) Schallwellen in die Lackzusammensetzung (180) einbringt;\nwobei die Schallwellen auf die Lackzusammensetzung (180) einwirken und vorhandene Cluster in der Lackzusammensetzung (180) auflösen."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "2. Verfahren (200) nach Anspruch 1, wobei:\ndas Gefäß (110) eine Durchflusszelle (110) mit einer ersten Öffnung (112) und einer zweiten Öffnung (113) ist;\ndas Einsetzen (202) der Sonotrode (140) durch Einsetzen der Sonotrode (140) in eine entsprechende Einsetzöffnung (114) in der Durchflusszelle (110) erfolgt;\ndas Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110) durch Pumpen der Lackzusammensetzung (180) durch die Durchflusszelle (110) von der ersten Öffnung (112) zu der zweiten Öffnung (113) erfolgt, so dass die Lackzusammensetzung (180) an der ersten Öffnung (112) in die Durchflusszelle (110) eintritt und an der zweiten Öffnung (113) aus der Durchflusszelle (110) austritt;\ndie Sonotrode (140) so in der Durchflusszelle (110) angeordnet ist, dass die Lackzusammensetzung (180) beim Passieren der Durchflusszelle (110) mit der Sonotrode (140) in Kontakt kommt, wobei die Sonotrode (140) Schallwellen für die vorbestimmte Zeitdauer in entsprechende Volumenelemente der Lackzusammensetzung (180) einbringt; und\ndie vorbestimmte Zeitdauer mit einer entsprechenden Durchflussgeschwindigkeit der Lackzusammensetzung (180) durch die Durchflusszelle (110) korrespondiert.",
+    "output": "2. Method (200) according to claim 1, wherein:\nthe vessel (110) is a flow cell (110) having a first opening (112) and a second opening (113);\nthe insertion (202) of the sonotrode (140) is performed by inserting the sonotrode (140) into a corresponding insertion opening (114) in the flow cell (110);\nthe introduction (203) of the coating composition (180) into the vessel (110) is performed by pumping the coating composition (180) through the flow cell (110) from the first opening (112) to the second opening (113), such that the coating composition (180) enters the flow cell (110) at the first opening (112) and exits the flow cell (110) at the second opening (113);\nthe sonotrode (140) is arranged in the flow cell (110) such that the coating composition (180) contacts the sonotrode (140) as it passes through the flow cell (110), the sonotrode (140) introducing sound waves into corresponding volume elements of the coating composition (180) for the predetermined period of time; and\nthe predetermined time period corresponds to a corresponding flow rate of the coating composition (180) through the flow cell (110)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "2. Method (200) according to claim 1, wherein:\nthe vessel (110) is a flow cell (110) having a first opening (112) and a second opening (113);\nthe insertion (202) of the sonotrode (140) is performed by inserting the sonotrode (140) into a corresponding insertion opening (114) in the flow cell (110);\nthe introduction (203) of the coating composition (180) into the vessel (110) is performed by pumping the coating composition (180) through the flow cell (110) from the first opening (112) to the second opening (113), such that the coating composition (180) enters the flow cell (110) at the first opening (112) and exits the flow cell (110) at the second opening (113);\nthe sonotrode (140) is arranged in the flow cell (110) such that the coating composition (180) contacts the sonotrode (140) as it passes through the flow cell (110), the sonotrode (140) introducing sound waves into corresponding volume elements of the coating composition (180) for the predetermined period of time; and\nthe predetermined time period corresponds to a corresponding flow rate of the coating composition (180) through the flow cell (110).",
+    "output": "2. Verfahren (200) nach Anspruch 1, wobei:\ndas Gefäß (110) eine Durchflusszelle (110) mit einer ersten Öffnung (112) und einer zweiten Öffnung (113) ist;\ndas Einsetzen (202) der Sonotrode (140) durch Einsetzen der Sonotrode (140) in eine entsprechende Einsetzöffnung (114) in der Durchflusszelle (110) erfolgt;\ndas Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110) durch Pumpen der Lackzusammensetzung (180) durch die Durchflusszelle (110) von der ersten Öffnung (112) zu der zweiten Öffnung (113) erfolgt, so dass die Lackzusammensetzung (180) an der ersten Öffnung (112) in die Durchflusszelle (110) eintritt und an der zweiten Öffnung (113) aus der Durchflusszelle (110) austritt;\ndie Sonotrode (140) so in der Durchflusszelle (110) angeordnet ist, dass die Lackzusammensetzung (180) beim Passieren der Durchflusszelle (110) mit der Sonotrode (140) in Kontakt kommt, wobei die Sonotrode (140) Schallwellen für die vorbestimmte Zeitdauer in entsprechende Volumenelemente der Lackzusammensetzung (180) einbringt; und\ndie vorbestimmte Zeitdauer mit einer entsprechenden Durchflussgeschwindigkeit der Lackzusammensetzung (180) durch die Durchflusszelle (110) korrespondiert."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "3. Verfahren (200) nach Anspruch 1, wobei die vorbestimmte Zeitdauer pro Masseeinheit der Lackzusammensetzung (180) zwischen 60 s/kg Sekunden und 2000 s/kg beträgt.",
+    "output": "3. The method (200) according to claim 1, wherein the predetermined time per unit mass of the coating composition (180) is between 60 s/kg seconds and 2000 s/kg."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "3. The method (200) according to claim 1, wherein the predetermined time per unit mass of the coating composition (180) is between 60 s/kg seconds and 2000 s/kg.",
+    "output": "3. Verfahren (200) nach Anspruch 1, wobei die vorbestimmte Zeitdauer pro Masseeinheit der Lackzusammensetzung (180) zwischen 60 s/kg Sekunden und 2000 s/kg beträgt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "4. Verfahren (200) nach Anspruch 2, wobei die Durchflussgeschwindigkeit der Lackzusammensetzung (180) durch die Durchflusszelle (110) zwischen 0,5 g/s und 15 g/s beträgt.",
+    "output": "4. The method (200) according to claim 2, wherein the flow rate of the coating composition (180) through the flow cell (110) is between 0.5 g/s and 15 g/s."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "4. The method (200) according to claim 2, wherein the flow rate of the coating composition (180) through the flow cell (110) is between 0.5 g/s and 15 g/s.",
+    "output": "4. Verfahren (200) nach Anspruch 2, wobei die Durchflussgeschwindigkeit der Lackzusammensetzung (180) durch die Durchflusszelle (110) zwischen 0,5 g/s und 15 g/s beträgt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "5. Verfahren (200) nach einem der vorstehenden Ansprüche, ferner umfassend das Temperieren der Lackzusammensetzung (180) auf eine Temperatur zwischen 5 °C und 25 °C vor dem Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110).",
+    "output": "5. A method (200) according to any one of the preceding claims, further comprising tempering the coating composition (180) to a temperature between 5 °C and 25 °C prior to introducing (203) the coating composition (180) into the vessel (110)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "5. A method (200) according to any one of the preceding claims, further comprising tempering the coating composition (180) to a temperature between 5 °C and 25 °C prior to introducing (203) the coating composition (180) into the vessel (110).",
+    "output": "5. Verfahren (200) nach einem der vorstehenden Ansprüche, ferner umfassend das Temperieren der Lackzusammensetzung (180) auf eine Temperatur zwischen 5 °C und 25 °C vor dem Einbringen (203) der Lackzusammensetzung (180) in das Gefäß (110)."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "6. Verfahren (200) nach Anspruch 5, wobei das Temperieren der Lackzusammensetzung (180) durch das Leiten eines entsprechend temperierten Temperierfluidstroms durch eine Temperierkavität (115) des Gefäßes (110) erfolgt.",
+    "output": "6. The method (200) of claim 5, wherein tempering the coating composition (180) is performed by passing an appropriately tempered tempering fluid stream through a tempering cavity (115) of the vessel (110)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "6. The method (200) of claim 5, wherein tempering the coating composition (180) is performed by passing an appropriately tempered tempering fluid stream through a tempering cavity (115) of the vessel (110).",
+    "output": "6. Verfahren (200) nach Anspruch 5, wobei das Temperieren der Lackzusammensetzung (180) durch das Leiten eines entsprechend temperierten Temperierfluidstroms durch eine Temperierkavität (115) des Gefäßes (110) erfolgt."
+  },
+  {
+    "instruction": "Translate the following text from German to English.",
+    "input": "7. Verfahren (200) nach einem der vorstehenden Ansprüche, wobei das Betreiben (204) der Sonotrode (140) mit einer Frequenz zwischen 2 kHz und 200 kHz, bevorzugt zwischen 10 kHz und 40 kHz, erfolgt, wobei die Sonotrode (140) entsprechende Schallwellen in der Lackzusammensetzung (180) erzeugt.",
+    "output": "7. Method (200) according to any one of the preceding claims, wherein operating (204) the sonotrode (140) at a frequency between 2 kHz and 200 kHz, preferably between 10 kHz and 40 kHz, wherein the sonotrode (140) generates corresponding sound waves in the paint composition (180)."
+  },
+  {
+    "instruction": "Translate the following text from English to German.",
+    "input": "7. Method (200) according to any one of the preceding claims, wherein operating (204) the sonotrode (140) at a frequency between 2 kHz and 200 kHz, preferably between 10 kHz and 40 kHz, wherein the sonotrode (140) generates corresponding sound waves in the paint composition (180).",
+    "output": "7. Verfahren (200) nach einem der vorstehenden Ansprüche, wobei das Betreiben (204) der Sonotrode (140) mit einer Frequenz zwischen 2 kHz und 200 kHz, bevorzugt zwischen 10 kHz und 40 kHz, erfolgt, wobei die Sonotrode (140) entsprechende Schallwellen in der Lackzusammensetzung (180) erzeugt."
+  },

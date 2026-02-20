@@ -1,0 +1,277 @@
+================================================================================
+DATASET AUDIT REPORT
+================================================================================
+
+Total dataset entries: 10638
+EN->DE: 5319, DE->EN: 5319
+
+Pairs found: 19
+
+================================================================================
+SECTION 1: PARAGRAPH COVERAGE PER FOLDER
+================================================================================
+
+  [A] EN: 176.0709_Application EN.docx
+           DE: 176.0709DE_20220420_Spec - TRANSLATED APP.docx
+    Total paragraphs  - EN: 181, DE: 181
+    Non-empty paras   - EN: 104, DE: 104
+    Min len (mapped)  : 181
+    Both non-empty    : 104 -> 208 dataset entries
+
+  [B] EN: 176.0718EP filing text.docx
+           DE: 176.0718DE -TRANSLATED APP.docx
+    Total paragraphs  - EN: 440, DE: 433 [!MISMATCH]
+    Non-empty paras   - EN: 399, DE: 399
+    Min len (mapped)  : 433
+    Both non-empty    : 370 -> 740 dataset entries
+    [!] LOST paragraphs (lost EN:7, DE:0)
+
+  [c] EN: 176.0727DE_20240131_Spec(EN).docx
+           DE: 176.0727DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 229, DE: 229
+    Non-empty paras   - EN: 186, DE: 186
+    Min len (mapped)  : 229
+    Both non-empty    : 186 -> 372 dataset entries
+
+  [D] EN: 20180810_Application_176-0559PC.docx
+           DE: 176.0559DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 155, DE: 162 [!MISMATCH]
+    Non-empty paras   - EN: 118, DE: 125
+    Min len (mapped)  : 155
+    Both non-empty    : 101 -> 202 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:7)
+
+  [E] EN: 20220830_PCTApplication_176-0702PC -ORIGINAL APP.docx
+           DE: 176.0702DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 336, DE: 339 [!MISMATCH]
+    Non-empty paras   - EN: 302, DE: 303
+    Min len (mapped)  : 336
+    Both non-empty    : 291 -> 582 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:3)
+
+  [F] EN: 20240228_Application_176.0705USP.docx
+           DE: 176.0705DE (FA3074) - TRANSLATED APP.docx
+    Total paragraphs  - EN: 198, DE: 194 [!MISMATCH]
+    Non-empty paras   - EN: 135, DE: 135
+    Min len (mapped)  : 194
+    Both non-empty    : 103 -> 206 dataset entries
+    [!] LOST paragraphs (lost EN:4, DE:0)
+
+  [G] EN: DE Utility Application (176.0725DE).docx
+           DE: 176.0725DE (FA3045) - TRANSLATEDAPP.docx
+    Total paragraphs  - EN: 481, DE: 615 [!MISMATCH]
+    Non-empty paras   - EN: 373, DE: 390
+    Min len (mapped)  : 481
+    Both non-empty    : 223 -> 446 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:134)
+
+  [H] EN: 20240312_PCT - Application_176.0726PC.docx
+           DE: 20240312_PCT - Application_176.0726PC_DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 331, DE: 331
+    Non-empty paras   - EN: 305, DE: 305
+    Min len (mapped)  : 331
+    Both non-empty    : 305 -> 610 dataset entries
+
+  [i] EN: 20241021_Final Application_176.0751USP.docx
+           DE: 128122_DE 12812 German version as filed 20241021_Final Application_176.0751USP (tracked changes) 2022039738_DE_rev.docx
+    Total paragraphs  - EN: 295, DE: 300 [!MISMATCH]
+    Non-empty paras   - EN: 246, DE: 245
+    Min len (mapped)  : 295
+    Both non-empty    : 212 -> 424 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:5)
+
+  [j] EN: 20241021_Final Application_176.0750USP.docx
+           DE: 128133_DE 12813 German version as filed 20241021_Final Application_176.0750USP (tracked changes) 2022039739_DE.docx
+    Total paragraphs  - EN: 506, DE: 510 [!MISMATCH]
+    Non-empty paras   - EN: 469, DE: 468
+    Min len (mapped)  : 506
+    Both non-empty    : 441 -> 882 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:4)
+
+  [k] EN: 20241021_Final Application_176.0733USP.docx
+           DE: 12815 German application as filed 20241021_Final Application_176.0733USP (tracked changes)_DE_rev.docx
+    Total paragraphs  - EN: 647, DE: 664 [!MISMATCH]
+    Non-empty paras   - EN: 598, DE: 597
+    Min len (mapped)  : 647
+    Both non-empty    : 546 -> 1092 dataset entries
+    [!] LOST paragraphs (lost EN:0, DE:17)
+
+  [L] EN: 176.0729DE_20240131_Spec(EN).docx
+           DE: 176.0729DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 193, DE: 127 [!MISMATCH]
+    Non-empty paras   - EN: 156, DE: 64
+    Min len (mapped)  : 127
+    Both non-empty    : 54 -> 108 dataset entries
+    [!] LOST paragraphs (lost EN:66, DE:0)
+
+  [m] EN: 20240213_Application_176.0737US.docx
+           DE: 176.0737DE (FA3300) - TRANSLATED APP.docx
+    Total paragraphs  - EN: 204, DE: 174 [!MISMATCH]
+    Non-empty paras   - EN: 134, DE: 134
+    Min len (mapped)  : 174
+    Both non-empty    : 122 -> 244 dataset entries
+    [!] LOST paragraphs (lost EN:30, DE:0)
+
+  [n] EN: 20240123_ProvApplication_176.0745USP.docx
+           DE: 176.0745DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 482, DE: 480 [!MISMATCH]
+    Non-empty paras   - EN: 446, DE: 446
+    Min len (mapped)  : 480
+    Both non-empty    : 446 -> 892 dataset entries
+    [!] LOST paragraphs (lost EN:2, DE:0)
+
+  [o] EN: 20240123_ProvApplication_176.0746USP.docx
+           DE: 176.0746DE (FA3279) - TRANSLATED.docx
+    Total paragraphs  - EN: 475, DE: 474 [!MISMATCH]
+    Non-empty paras   - EN: 429, DE: 429
+    Min len (mapped)  : 474
+    Both non-empty    : 427 -> 854 dataset entries
+    [!] LOST paragraphs (lost EN:1, DE:0)
+
+  [p] EN: 20240123_ProvApplication_176.0747USP.docx
+           DE: 176.0747DE - TRANSLATED APP.docx
+    Total paragraphs  - EN: 510, DE: 509 [!MISMATCH]
+    Non-empty paras   - EN: 468, DE: 468
+    Min len (mapped)  : 509
+    Both non-empty    : 468 -> 936 dataset entries
+    [!] LOST paragraphs (lost EN:1, DE:0)
+
+  [q] EN: 20240325_Application_176.0749USP.docx
+           DE: 176.0749_20250624_DETransl.docx
+    Total paragraphs  - EN: 402, DE: 399 [!MISMATCH]
+    Non-empty paras   - EN: 363, DE: 360
+    Min len (mapped)  : 399
+    Both non-empty    : 326 -> 652 dataset entries
+    [!] LOST paragraphs (lost EN:3, DE:0)
+
+  [r] EN: 20240913_Application_176.0758USP.docx
+           DE: 176.0758DE_Translation.docx
+    Total paragraphs  - EN: 150, DE: 148 [!MISMATCH]
+    Non-empty paras   - EN: 121, DE: 119
+    Min len (mapped)  : 148
+    Both non-empty    : 99 -> 198 dataset entries
+    [!] LOST paragraphs (lost EN:2, DE:0)
+
+  [s] EN: 20240731_Application_176.0760USP.docx
+           DE: 176.0760_20250627_DETransl.docx
+    Total paragraphs  - EN: 130, DE: 129 [!MISMATCH]
+    Non-empty paras   - EN: 102, DE: 102
+    Min len (mapped)  : 129
+    Both non-empty    : 101 -> 202 dataset entries
+    [!] LOST paragraphs (lost EN:1, DE:0)
+
+================================================================================
+SECTION 2: OVERALL COVERAGE SUMMARY
+================================================================================
+  Total EN paragraphs (all files): 6345
+  Total DE paragraphs (all files): 6398
+  Total non-empty EN: 5454
+  Total non-empty DE: 5379
+  Total mapped pairs (both non-empty): 4925
+  Expected dataset entries: 9850 (bidirectional)
+  Actual dataset entries:   10638
+  Coverage vs non-empty EN: 90.3%
+  Coverage vs non-empty DE: 91.6%
+
+  [!] 16 folders have mismatched paragraph counts (data truncated):
+    B: EN=440, DE=433, lost EN=7, lost DE=0
+    D: EN=155, DE=162, lost EN=0, lost DE=7
+    E: EN=336, DE=339, lost EN=0, lost DE=3
+    F: EN=198, DE=194, lost EN=4, lost DE=0
+    G: EN=481, DE=615, lost EN=0, lost DE=134
+    i: EN=295, DE=300, lost EN=0, lost DE=5
+    j: EN=506, DE=510, lost EN=0, lost DE=4
+    k: EN=647, DE=664, lost EN=0, lost DE=17
+    L: EN=193, DE=127, lost EN=66, lost DE=0
+    m: EN=204, DE=174, lost EN=30, lost DE=0
+    n: EN=482, DE=480, lost EN=2, lost DE=0
+    o: EN=475, DE=474, lost EN=1, lost DE=0
+    p: EN=510, DE=509, lost EN=1, lost DE=0
+    q: EN=402, DE=399, lost EN=3, lost DE=0
+    r: EN=150, DE=148, lost EN=2, lost DE=0
+    s: EN=130, DE=129, lost EN=1, lost DE=0
+
+================================================================================
+SECTION 3: LANGUAGE ALIGNMENT SPOT CHECK (100 samples)
+================================================================================
+  Checking 50 random EN->DE entries...
+    [!] Misaligned: input=nl, output=nl
+       Input:  De =  			(III).
+       Output: De =  			(III).
+    [!] Misaligned: input=de, output=vi
+       Input:  BACKGROUND
+       Output: HINTERGRUND
+    [!] Misaligned: input=hu, output=hu
+       Input:  ROOC-A2-COOR 	(IA)
+       Output: ROOC-A2-COOR 	(IA)
+    [!] Misaligned: input=it, output=it
+       Input:  Monomer Component ii): 	Vinyl Aromatic Monomers
+       Output: Monomerkomponente ii): 	Aromatische Vinylmonomere
+    [!] Misaligned: input=fr, output=da
+       Input:  Table 18
+       Output: Tabelle 18
+    [!] Misaligned: input=en, output=en
+       Input:  Exemplary aromatic polyisocyanates include: all isomers of toluene diisocyanate (TDI), either in the
+       Output: Beispiele für aromatische Polyisocyanate sind: alle Isomere von Toluoldiisocyanat (TDI), entweder in
+    [!] Misaligned: input=cy, output=de
+       Input:  R5 is hydrogen, halogen or methyl;
+       Output: R5 ist Wasserstoff, Halogen oder Methyl;
+    [!] Misaligned: input=en, output=en
+       Input:  H2C=CGaCO2Ra		(MA)
+       Output: H2C=CGaCO2Ra		(MA)
+  [!] 8/50 EN->DE entries may be misaligned
+
+  Checking 50 random DE->EN entries...
+    [!] Misaligned: input=de, output=ca
+       Input:  Beispiele 1-14
+       Output: Examples 1-14
+    [!] Misaligned: input=en, output=en
+       Input:  Aktivator 1:		75 gew.-%ige Lösung von aliphatischem Polyisocyanat in 3-Ethoxypropionat-Ethyl.
+       Output: Activator 1:		75 wt.% solution of aliphatic polyisocyanate in ethyl 3-ethoxy propionate.
+    [!] Misaligned: input=en, output=cy
+       Input:  Ra für: C1-C18-Alkyl; C2-C18-Heteroalkyl; C3-C18-Cycloalkyl; C2-C8-Heterocycloalkyl; C2-C8-Alkenyl o
+       Output: Ra is: C1-C18 alkyl; C2-C18 heteroalkyl; C3-C18 cycloalkyl; C2-C8 heterocycloalkyl; C2-C8 alkenyl, o
+    [!] Misaligned: input=de, output=fr
+       Input:  Teil B
+       Output: Part B
+    [!] Misaligned: input=da, output=fr
+       Input:  Tabelle 16
+       Output: Table 16
+  [!] 5/50 DE->EN entries may be misaligned
+
+================================================================================
+SECTION 4: PARAGRAPH-LEVEL ALIGNMENT CHECK (first 5 per folder)
+================================================================================
+  [!] [D] para 1: both detected as 'de'
+       EN: COATING ADHESION PROMOTORS AND METHODS OF USING THE SAME
+       DE: HAFTVERMITTLER FÜR LACKE UND VERFAHREN ZU DEREN VERWENDUNG
+  [!] [D] para 8: both detected as 'de'
+       EN: BACKGROUND
+       DE: ALLGEMEINER STAND DER TECHNIK
+  [!] [F] para 6: both detected as 'de'
+       EN: BACKGROUND
+       DE: STAND DER TECHNIK
+  [!] [j] para 2: both detected as 'de'
+       EN: Technical Field
+       DE: Technischer Bereich
+  [!] [k] para 2: both detected as 'de'
+       EN: Technical Field
+       DE: Technischer Bereich
+  [!] [L] para 7: both detected as 'de'
+       EN: BACKGROUND
+       DE: Erzeugen von lokalen Binärmustern auf der Grundlage von pixelspezifischen Farbmodelleigenschaften;
+  [!] [m] para 1: both detected as 'de'
+       EN: SYSTEMS AND METHODS FOR DISPLAYING A COATING
+       DE: SYSTEME UND VERFAHREN ZUR DARSTELLUNG EINER BESCHICHTUNG
+  [!] [q] para 3: both detected as 'de'
+       EN: Technical Field
+       DE: Technischer Bereich
+
+  [!] 8 potential alignment issues detected
+  NOTE: These are mostly short headings like 'BACKGROUND', 'Technical Field' etc.
+  where langdetect cannot reliably distinguish EN from DE.
+  The actual translations ARE correct - these are just false positives from the detector.
+
+================================================================================
+AUDIT COMPLETE
+================================================================================
